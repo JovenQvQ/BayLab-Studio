@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
@@ -100,7 +101,13 @@ const script = await bundle('start.mjs');
 const logo = read('src/template.html').match(
   /<svg role="img" aria-label="BayLab mark"[^>]*>.*?<\/svg>/s,
 )[0];
-const home = makeStart(read('src/start.html'), logo);
+let home = makeStart(read('src/start.html'), logo);
+// Refresh cached film and stills when their content changes, keeping the
+// original filenames for offline playback and links in the learning guide.
+for (const file of new Set(home.match(/learning\/[\w./-]+\.(?:mp4|png)\b/g))) {
+  const version = createHash('sha256').update(fs.readFileSync(file)).digest('hex').slice(0, 12);
+  home = home.replaceAll(file, file + '?v=' + version);
+}
 // Keep the public project URL and the offline entry point in sync.
 const landingPage = studyPage(home).replace('/*START*/', () => script);
 for (const entry of ['index.html', 'START-HERE.html']) fs.writeFileSync(entry, landingPage);

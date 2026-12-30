@@ -63,6 +63,33 @@ function geom(vs, indices) {
   g.computeVertexNormals();
   return g;
 }
+// A one-metre repeat with filtered 8 mm joints. Raised strips shimmer once
+// their projected width falls below a pixel in a moving walkthrough.
+function tileFloor(geometry, material, levelZ) {
+  const tile = document.createElement('canvas');
+  tile.width = tile.height = 256;
+  const paint = tile.getContext('2d');
+  paint.fillStyle = '#' + materials.slab;
+  paint.fillRect(0, 0, 256, 256);
+  paint.strokeStyle = '#' + materials.grid;
+  paint.lineWidth = 2;
+  paint.strokeRect(0, 0, 256, 256);
+  const map = new T.CanvasTexture(tile);
+  map.colorSpace = T.SRGBColorSpace;
+  map.wrapS = map.wrapT = T.RepeatWrapping;
+  map.anisotropy = Math.min(8, gl.capabilities.getMaxAnisotropy());
+  material.map = map;
+  material.color.set(0xffffff);
+
+  // Only the walking surface gets joints. Other faces sample the tile centre.
+  const pos = geometry.attributes.position;
+  const uv = new T.BufferAttribute(new Float32Array(pos.count * 2).fill(0.5), 2);
+  for (let i = 0; i < pos.count; i += 3) {
+    if ([i, i + 1, i + 2].every((j) => Math.abs(pos.getZ(j) - levelZ) < 0.0001))
+      for (let j = i; j < i + 3; j++) uv.setXY(j, pos.getX(j), pos.getY(j));
+  }
+  geometry.setAttribute('uv', uv);
+}
 function lightRig(scene, center, radius, indoor = false) {
   const hemi = new T.HemisphereLight(0xf3faff, 0xd6d7cf, indoor ? 2.3 : 1.9);
   hemi.position.set(0, 0, 1);
@@ -101,6 +128,7 @@ function makeScene(shot) {
   const bay = isBay(view),
     core = isCore(view),
     walk = view === 'lobby' || view === 'hall';
+  const levelZ = view === 'lobby' ? 0 : 11.28;
   const floor = view === 'floor',
     site = view === 'site' || view === 'yard';
   function add(g, m, alpha = 1, outline = true, flat = false) {
@@ -145,8 +173,10 @@ function makeScene(shot) {
       if (p.y < 1) block(p.x - 0.05, -0.15, p.z - 0.05, w + 0.1, 0.15, 0.05, 'sill');
     }
     if (m === 'door' && walk && w > 0.4) {
-      for (const x of [p.x - 0.06, q.x]) block(x, p.y - 0.093, p.z, 0.06, 0.24, h + 0.05, 'frame');
-      block(p.x, p.y - 0.093, q.z, w, 0.24, 0.05, 'frame');
+      // Lap the trim over the opening so its edges never coincide with the wall.
+      for (const x of [p.x - 0.05, q.x - 0.01])
+        block(x, p.y - 0.093, p.z, 0.06, 0.24, h + 0.05, 'frame');
+      block(p.x + 0.01, p.y - 0.093, q.z - 0.01, w - 0.02, 0.24, 0.06, 'frame');
       if (tag.includes('-D-H')) return;
       for (const yy of [p.y - 0.025, q.y]) {
         if (w >= 1) block(p.x + 0.12, yy, p.z + 1.19, w * 0.35, 0.025, 0.73, 'glass');
@@ -219,9 +249,6 @@ function makeScene(shot) {
     include('Faculty-Services', (tag) => tag.startsWith(level + '-'));
     if (view === 'lobby') block(-100, -100, -0.28, 200, 200, 0.265, 'paving');
     if (walk) {
-      const levelZ = level === '04' ? 11.28 : 0;
-      for (let i = 0; i <= 60; i++) block(i - 0.004, 0, levelZ + 0.001, 0.008, 25, 0.002, 'grid');
-      for (let j = 0; j <= 25; j++) block(0, j - 0.004, levelZ + 0.001, 60, 0.008, 0.002, 'grid');
       for (let j of [11.022, 13.91]) block(0, j, levelZ + 0.003, 60, 0.068, 0.003, 'frame');
     }
   } else if (bay) {
@@ -247,6 +274,7 @@ function makeScene(shot) {
       polygonOffsetFactor: 1,
       polygonOffsetUnits: 1,
     });
+    if (walk && m === 'slab') tileFloor(g, mat, levelZ);
     const piece = new T.Mesh(g, mat);
     piece.castShadow = piece.receiveShadow = alpha === 1;
     env.add(piece);
@@ -270,6 +298,7 @@ function makeScene(shot) {
     const old = cache.get(first);
     old.traverse((o) => {
       o.geometry?.dispose();
+      o.material?.map?.dispose();
       o.material?.dispose();
       o.shadow?.dispose();
     });
@@ -304,7 +333,12 @@ function render(beat, sec, raw = false, quality = 0.959, portrait = false) {
       0.03,
       400,
     );
-  else cam = new T.PerspectiveCamera(fov, wide, 0.027, 400);
+  else {
+    // The road is only 8 mm above the ground. A close-up near plane loses
+    // that separation at the aerial camera's distance, causing z-fighting.
+    const near = view === 'site' ? 5 : 0.15;
+    cam = new T.PerspectiveCamera(fov, wide, near, 400);
+  }
   cam.up.set(0, 0, 1);
   cam.position.set(...eye);
   cam.lookAt(...target);
