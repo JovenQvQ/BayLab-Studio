@@ -20,7 +20,7 @@ if (hosted) {
   for (const a of document.querySelectorAll('a[href]')) {
     const path = a.getAttribute('href');
     if (path.endsWith('.md')) {
-      a.href = 'https://github.com/Jiangwen-Dong/BayLab-Studio/blob/main/' + path;
+      a.href = 'https://github.com/JovenQvQ/BayLab-Studio/blob/main/' + path;
     } else if (/\.(ifc|dwg|dxf|csv|xlsx|bcfzip|srt|json)$/i.test(path)) {
       a.download = '';
       const label = a.querySelector('.filetype');

@@ -46,7 +46,7 @@ The build embeds the study models, web-ifc worker, fonts, WebAssembly and sample
 
 ## Publish on GitHub Pages
 
-The [live studio](https://jiangwen-dong.github.io/BayLab-Studio/) serves the root of the `main` branch. Keep `.nojekyll` at the root and commit the generated pages alongside the source. Run the build before publishing changes. Open the project URL, start a lesson and play a film chapter to check the release. No server application or credentials are required by the lab.
+The [live studio](https://jovenqvq.github.io/BayLab-Studio/) serves the root of the `main` branch. Keep `.nojekyll` at the root and commit the generated pages alongside the source. Run the build before publishing changes. Open the project URL, start a lesson and play a film chapter to check the release. No server application or credentials are required by the lab.
 
 ## Recreate the models and drawings
 

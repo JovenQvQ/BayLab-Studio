@@ -2,7 +2,7 @@
   "name": "baylab-studio",
   "version": "2.1.0",
   "description": "Offline BIM coordination studio for teaching IFC review, route selection and cost tracing.",
-  "repository": "github:Jiangwen-Dong/BayLab-Studio",
+  "repository": "github:JovenQvQ/BayLab-Studio",
   "private": true,
   "type": "module",
   "scripts": {
