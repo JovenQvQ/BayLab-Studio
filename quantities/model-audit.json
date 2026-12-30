@@ -1,0 +1,28 @@
+{
+  "Elements": {
+    "Civil": 2281,
+    "Services": 734
+  },
+  "Spaces": 255,
+  "SampleHKD": {
+    "civil": 12274179.07,
+    "services": 1678231.04
+  },
+  "Level04BaysHKD": {
+    "West": 18202.88,
+    "East": 18202.88
+  },
+  "SolidTests": {
+    "Civil / civil": 880,
+    "Services / civil": 113,
+    "Service / service": 336
+  },
+  "SameSystemJunctions": {
+    "Hydrant main": 72,
+    "Cold water": 24,
+    "Sprinkler": 112
+  },
+  "VerifiedShaftOpenings": 32,
+  "OtherOverlaps": [],
+  "Scope": "Generated civil and services solids. Bounding overlap threshold 0.01 mm. Volume threshold 1e-7 m3. Site and IfcSpace volumes excluded. Nominal same-system connections reported separately. No compliance judgement."
+}

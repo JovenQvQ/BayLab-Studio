@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "04-CW-M",
+    "guid": "0tNwI4N8rRIAUYDygwlg0M",
+    "name": "Cold water main",
+    "y": 280,
+    "z": 2820,
+    "width": 60,
+    "height": 60,
+    "radius": 30
+  },
+  {
+    "tag": "04-SP-M",
+    "guid": "26rQDoRyfMGwhkq5B7jl_p",
+    "name": "Sprinkler main",
+    "y": 2500,
+    "z": 2850,
+    "width": 90,
+    "height": 90,
+    "radius": 45
+  },
+  {
+    "tag": "04-CT-M",
+    "guid": "1ev6jIqYHSke$05YyZ5nV0",
+    "name": "Power tray",
+    "y": 2780,
+    "z": 2900,
+    "width": 200,
+    "height": 100,
+    "radius": 0
+  }
+]

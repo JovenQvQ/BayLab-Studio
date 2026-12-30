@@ -1,0 +1,863 @@
+﻿IFC tag,Level,Element,Bay,Rate ID,Scope,Unit,Quantity,Sample HKD/unit,Sample HKD
+01-W-SD-01-01,1,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+01-W-SD-01-01,1,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+01-W-SD-01-02,1,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+01-W-SD-01-02,1,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+01-W-SD-01-03,1,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+01-W-SD-01-03,1,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+01-W-SD-01-04,1,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+01-W-SD-01-04,1,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+01-W-SD-01-05,1,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+01-W-FW-01-01,1,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+01-W-FW-01-01,1,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+01-W-FW-01-02,1,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+01-W-FW-01-02,1,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+01-W-FW-01-03,1,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+01-W-FW-01-03,1,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+01-W-FW-01-04,1,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+01-W-FW-01-04,1,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+01-W-FW-01-05,1,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+01-E-SD-01-01,1,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+01-E-SD-01-01,1,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+01-E-SD-01-02,1,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+01-E-SD-01-02,1,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+01-E-SD-01-03,1,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+01-E-SD-01-03,1,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+01-E-SD-01-04,1,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+01-E-SD-01-04,1,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+01-E-SD-01-05,1,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+01-E-FW-01-01,1,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+01-E-FW-01-01,1,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+01-E-FW-01-02,1,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+01-E-FW-01-02,1,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+01-E-FW-01-03,1,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+01-E-FW-01-03,1,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+01-E-FW-01-04,1,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+01-E-FW-01-04,1,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+01-E-FW-01-05,1,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+01-SD-1,1,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+01-FW-1,1,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+01-SD-2,1,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+01-FW-2,1,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+01-SD-3,1,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+01-FW-3,1,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+01-CW-M,1,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+01-CW-B,1,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+01-CW-V,1,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+01-CW-R,1,Cold water riser,,CW,"Cold water, OD 60",m,3.6,166,597.6
+01-FW-B,1,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+01-FW-V,1,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+01-FW-R,1,Hydrant main riser,,FW,"Fire main, OD 160",m,3.6,380,1368.0
+01-SP-M,1,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+01-SP-B,1,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+01-SP-V,1,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+01-SP-R,1,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.6,248,892.8
+01-SO-R,1,Foul riser,,SO,"Soil riser, OD 110",m,3.6,240,864.0
+01-RW-1,1,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+01-RW-2,1,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+01-RW-3,1,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+01-RW-4,1,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+01-CT-M,1,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+01-CT-B,1,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+01-CT-R,1,Power riser tray,,CT,Power cable tray,m,3.6,238,856.8
+01-DB,1,Main board,,BD,Distribution board,no.,1,3640,3640
+01-CT-F,1,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+01-CT-L,1,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+01-PA-1,1,Stair air riser,,PR,Stair air riser skin,m2,7.92,510,4039.2
+01-PA-2,1,Stair air riser,,PR,Stair air riser skin,m2,7.92,510,4039.2
+01-AC-S02,1,Wall AC 01-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-S03,1,Wall AC 01-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-S04,1,Wall AC 01-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-S07,1,Wall AC 01-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-N07,1,Wall AC 01-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-S08,1,Wall AC 01-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-N08,1,Wall AC 01-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-S09,1,Wall AC 01-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-N09,1,Wall AC 01-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-AC-N10,1,Wall AC 01-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+01-SP-D1,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H1,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D2,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H2,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D3,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H3,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D4,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H4,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D5,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H5,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D6,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H6,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D7,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H7,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D8,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H8,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D9,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H9,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D10,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H10,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-SP-D11,1,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+01-SP-H11,1,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+01-HY-B1-1,1,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+01-HY-B1-2,1,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+01-HY-B1-3,1,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+01-HY-1,1,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+01-HY-B2-1,1,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+01-HY-B2-2,1,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+01-HY-B2-3,1,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+01-HY-2,1,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+02-W-SD-02-01,2,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+02-W-SD-02-01,2,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+02-W-SD-02-02,2,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+02-W-SD-02-02,2,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+02-W-SD-02-03,2,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+02-W-SD-02-03,2,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+02-W-SD-02-04,2,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+02-W-SD-02-04,2,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+02-W-SD-02-05,2,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+02-W-FW-02-01,2,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+02-W-FW-02-01,2,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+02-W-FW-02-02,2,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+02-W-FW-02-02,2,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+02-W-FW-02-03,2,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+02-W-FW-02-03,2,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+02-W-FW-02-04,2,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+02-W-FW-02-04,2,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+02-W-FW-02-05,2,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+02-E-SD-02-01,2,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+02-E-SD-02-01,2,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+02-E-SD-02-02,2,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+02-E-SD-02-02,2,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+02-E-SD-02-03,2,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+02-E-SD-02-03,2,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+02-E-SD-02-04,2,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+02-E-SD-02-04,2,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+02-E-SD-02-05,2,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+02-E-FW-02-01,2,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+02-E-FW-02-01,2,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+02-E-FW-02-02,2,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+02-E-FW-02-02,2,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+02-E-FW-02-03,2,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+02-E-FW-02-03,2,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+02-E-FW-02-04,2,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+02-E-FW-02-04,2,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+02-E-FW-02-05,2,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+02-SD-1,2,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+02-FW-1,2,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+02-SD-2,2,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+02-FW-2,2,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+02-SD-3,2,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+02-FW-3,2,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+02-CW-M,2,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+02-CW-B,2,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+02-CW-V,2,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+02-CW-R,2,Cold water riser,,CW,"Cold water, OD 60",m,3.76,166,624.16
+02-FW-B,2,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+02-FW-V,2,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+02-FW-R,2,Hydrant main riser,,FW,"Fire main, OD 160",m,3.76,380,1428.8
+02-SP-M,2,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+02-SP-B,2,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+02-SP-V,2,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+02-SP-R,2,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.76,248,932.48
+02-SO-R,2,Foul riser,,SO,"Soil riser, OD 110",m,3.76,240,902.4
+02-RW-1,2,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+02-RW-2,2,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+02-RW-3,2,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+02-RW-4,2,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+02-CT-M,2,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+02-CT-B,2,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+02-CT-R,2,Power riser tray,,CT,Power cable tray,m,3.76,238,894.88
+02-DB,2,Floor incoming board,,BD,Distribution board,no.,1,3640,3640
+02-CT-F,2,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+02-CT-L,2,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+02-PA-1,2,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+02-PA-2,2,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+02-AC-S02,2,Wall AC 02-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-S03,2,Wall AC 02-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-S04,2,Wall AC 02-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-S05,2,Wall AC 02-S05,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-S06,2,Wall AC 02-S06,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-S07,2,Wall AC 02-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-N07,2,Wall AC 02-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-S08,2,Wall AC 02-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-N08,2,Wall AC 02-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-S09,2,Wall AC 02-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-N09,2,Wall AC 02-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-AC-N10,2,Wall AC 02-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+02-SP-D1,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H1,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D2,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H2,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D3,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H3,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D4,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H4,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D5,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H5,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D6,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H6,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D7,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H7,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D8,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H8,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D9,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H9,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D10,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H10,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-SP-D11,2,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+02-SP-H11,2,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+02-HY-B1-1,2,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+02-HY-B1-2,2,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+02-HY-B1-3,2,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+02-HY-1,2,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+02-HY-B2-1,2,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+02-HY-B2-2,2,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+02-HY-B2-3,2,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+02-HY-2,2,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+03-W-SD-03-01,3,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+03-W-SD-03-01,3,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+03-W-SD-03-02,3,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+03-W-SD-03-02,3,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+03-W-SD-03-03,3,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+03-W-SD-03-03,3,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+03-W-SD-03-04,3,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+03-W-SD-03-04,3,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+03-W-SD-03-05,3,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+03-W-FW-03-01,3,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+03-W-FW-03-01,3,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+03-W-FW-03-02,3,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+03-W-FW-03-02,3,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+03-W-FW-03-03,3,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+03-W-FW-03-03,3,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+03-W-FW-03-04,3,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+03-W-FW-03-04,3,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+03-W-FW-03-05,3,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+03-E-SD-03-01,3,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+03-E-SD-03-01,3,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+03-E-SD-03-02,3,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+03-E-SD-03-02,3,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+03-E-SD-03-03,3,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+03-E-SD-03-03,3,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+03-E-SD-03-04,3,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+03-E-SD-03-04,3,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+03-E-SD-03-05,3,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+03-E-FW-03-01,3,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+03-E-FW-03-01,3,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+03-E-FW-03-02,3,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+03-E-FW-03-02,3,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+03-E-FW-03-03,3,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+03-E-FW-03-03,3,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+03-E-FW-03-04,3,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+03-E-FW-03-04,3,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+03-E-FW-03-05,3,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+03-SD-1,3,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+03-FW-1,3,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+03-SD-2,3,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+03-FW-2,3,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+03-SD-3,3,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+03-FW-3,3,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+03-CW-M,3,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+03-CW-B,3,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+03-CW-V,3,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+03-CW-R,3,Cold water riser,,CW,"Cold water, OD 60",m,3.76,166,624.16
+03-FW-B,3,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+03-FW-V,3,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+03-FW-R,3,Hydrant main riser,,FW,"Fire main, OD 160",m,3.76,380,1428.8
+03-SP-M,3,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+03-SP-B,3,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+03-SP-V,3,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+03-SP-R,3,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.76,248,932.48
+03-SO-R,3,Foul riser,,SO,"Soil riser, OD 110",m,3.76,240,902.4
+03-RW-1,3,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+03-RW-2,3,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+03-RW-3,3,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+03-RW-4,3,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+03-CT-M,3,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+03-CT-B,3,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+03-CT-R,3,Power riser tray,,CT,Power cable tray,m,3.76,238,894.88
+03-DB,3,Floor incoming board,,BD,Distribution board,no.,1,3640,3640
+03-CT-F,3,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+03-CT-L,3,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+03-PA-1,3,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+03-PA-2,3,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+03-AC-S02,3,Wall AC 03-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-S03,3,Wall AC 03-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-S04,3,Wall AC 03-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-S05,3,Wall AC 03-S05,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-S06,3,Wall AC 03-S06,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-S07,3,Wall AC 03-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-N07,3,Wall AC 03-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-S08,3,Wall AC 03-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-N08,3,Wall AC 03-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-S09,3,Wall AC 03-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-N09,3,Wall AC 03-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-AC-N10,3,Wall AC 03-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+03-SP-D1,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H1,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D2,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H2,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D3,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H3,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D4,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H4,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D5,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H5,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D6,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H6,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D7,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H7,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D8,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H8,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D9,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H9,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D10,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H10,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-SP-D11,3,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+03-SP-H11,3,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+03-HY-B1-1,3,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+03-HY-B1-2,3,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+03-HY-B1-3,3,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+03-HY-1,3,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+03-HY-B2-1,3,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+03-HY-B2-2,3,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+03-HY-B2-3,3,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+03-HY-2,3,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+04-W-SD-04-01,4,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+04-W-SD-04-01,4,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+04-W-SD-04-02,4,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+04-W-SD-04-02,4,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+04-W-SD-04-03,4,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+04-W-SD-04-03,4,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+04-W-SD-04-04,4,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+04-W-SD-04-04,4,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+04-W-SD-04-05,4,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+04-W-FW-04-01,4,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+04-W-FW-04-01,4,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+04-W-FW-04-02,4,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+04-W-FW-04-02,4,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+04-W-FW-04-03,4,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+04-W-FW-04-03,4,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+04-W-FW-04-04,4,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+04-W-FW-04-04,4,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+04-W-FW-04-05,4,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+04-E-SD-04-01,4,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+04-E-SD-04-01,4,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+04-E-SD-04-02,4,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+04-E-SD-04-02,4,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+04-E-SD-04-03,4,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+04-E-SD-04-03,4,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+04-E-SD-04-04,4,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+04-E-SD-04-04,4,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+04-E-SD-04-05,4,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+04-E-FW-04-01,4,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+04-E-FW-04-01,4,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+04-E-FW-04-02,4,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+04-E-FW-04-02,4,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+04-E-FW-04-03,4,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+04-E-FW-04-03,4,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+04-E-FW-04-04,4,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+04-E-FW-04-04,4,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+04-E-FW-04-05,4,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+04-SD-1,4,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+04-FW-1,4,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+04-SD-2,4,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+04-FW-2,4,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+04-SD-3,4,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+04-FW-3,4,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+04-CW-M,4,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+04-CW-B,4,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+04-CW-V,4,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+04-CW-R,4,Cold water riser,,CW,"Cold water, OD 60",m,3.76,166,624.16
+04-FW-B,4,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+04-FW-V,4,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+04-FW-R,4,Hydrant main riser,,FW,"Fire main, OD 160",m,3.76,380,1428.8
+04-SP-M,4,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+04-SP-B,4,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+04-SP-V,4,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+04-SP-R,4,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.76,248,932.48
+04-SO-R,4,Foul riser,,SO,"Soil riser, OD 110",m,3.76,240,902.4
+04-RW-1,4,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+04-RW-2,4,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+04-RW-3,4,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+04-RW-4,4,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+04-CT-M,4,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+04-CT-B,4,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+04-CT-R,4,Power riser tray,,CT,Power cable tray,m,3.76,238,894.88
+04-DB,4,Floor incoming board,,BD,Distribution board,no.,1,3640,3640
+04-CT-F,4,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+04-CT-L,4,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+04-PA-1,4,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+04-PA-2,4,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+04-AC-S02,4,Wall AC 04-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-S03,4,Wall AC 04-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-S04,4,Wall AC 04-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-S05,4,Wall AC 04-S05,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-S06,4,Wall AC 04-S06,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-S07,4,Wall AC 04-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-N07,4,Wall AC 04-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-S08,4,Wall AC 04-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-N08,4,Wall AC 04-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-S09,4,Wall AC 04-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-N09,4,Wall AC 04-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-AC-N10,4,Wall AC 04-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+04-SP-D1,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H1,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D2,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H2,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D3,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H3,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D4,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H4,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D5,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H5,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D6,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H6,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D7,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H7,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D8,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H8,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D9,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H9,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D10,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H10,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-SP-D11,4,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+04-SP-H11,4,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+04-HY-B1-1,4,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+04-HY-B1-2,4,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+04-HY-B1-3,4,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+04-HY-1,4,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+04-HY-B2-1,4,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+04-HY-B2-2,4,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+04-HY-B2-3,4,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+04-HY-2,4,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+05-W-SD-05-01,5,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+05-W-SD-05-01,5,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+05-W-SD-05-02,5,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+05-W-SD-05-02,5,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+05-W-SD-05-03,5,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+05-W-SD-05-03,5,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+05-W-SD-05-04,5,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+05-W-SD-05-04,5,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+05-W-SD-05-05,5,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+05-W-FW-05-01,5,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+05-W-FW-05-01,5,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+05-W-FW-05-02,5,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+05-W-FW-05-02,5,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+05-W-FW-05-03,5,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+05-W-FW-05-03,5,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+05-W-FW-05-04,5,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+05-W-FW-05-04,5,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+05-W-FW-05-05,5,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+05-E-SD-05-01,5,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+05-E-SD-05-01,5,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+05-E-SD-05-02,5,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+05-E-SD-05-02,5,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+05-E-SD-05-03,5,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+05-E-SD-05-03,5,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+05-E-SD-05-04,5,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+05-E-SD-05-04,5,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+05-E-SD-05-05,5,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+05-E-FW-05-01,5,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+05-E-FW-05-01,5,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+05-E-FW-05-02,5,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+05-E-FW-05-02,5,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+05-E-FW-05-03,5,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+05-E-FW-05-03,5,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+05-E-FW-05-04,5,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+05-E-FW-05-04,5,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+05-E-FW-05-05,5,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+05-SD-1,5,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+05-FW-1,5,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+05-SD-2,5,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+05-FW-2,5,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+05-SD-3,5,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+05-FW-3,5,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+05-CW-M,5,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+05-CW-B,5,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+05-CW-V,5,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+05-CW-R,5,Cold water riser,,CW,"Cold water, OD 60",m,3.76,166,624.16
+05-FW-B,5,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+05-FW-V,5,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+05-FW-R,5,Hydrant main riser,,FW,"Fire main, OD 160",m,3.76,380,1428.8
+05-SP-M,5,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+05-SP-B,5,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+05-SP-V,5,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+05-SP-R,5,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.76,248,932.48
+05-SO-R,5,Foul riser,,SO,"Soil riser, OD 110",m,3.76,240,902.4
+05-RW-1,5,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+05-RW-2,5,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+05-RW-3,5,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+05-RW-4,5,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+05-CT-M,5,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+05-CT-B,5,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+05-CT-R,5,Power riser tray,,CT,Power cable tray,m,3.76,238,894.88
+05-DB,5,Floor incoming board,,BD,Distribution board,no.,1,3640,3640
+05-CT-F,5,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+05-CT-L,5,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+05-PA-1,5,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+05-PA-2,5,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+05-AC-S02,5,Wall AC 05-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-S03,5,Wall AC 05-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-S04,5,Wall AC 05-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-S05,5,Wall AC 05-S05,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-S06,5,Wall AC 05-S06,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-S07,5,Wall AC 05-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-N07,5,Wall AC 05-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-S08,5,Wall AC 05-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-N08,5,Wall AC 05-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-S09,5,Wall AC 05-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-N09,5,Wall AC 05-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-AC-N10,5,Wall AC 05-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+05-SP-D1,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H1,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D2,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H2,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D3,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H3,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D4,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H4,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D5,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H5,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D6,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H6,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D7,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H7,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D8,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H8,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D9,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H9,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D10,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H10,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-SP-D11,5,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+05-SP-H11,5,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+05-HY-B1-1,5,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+05-HY-B1-2,5,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+05-HY-B1-3,5,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+05-HY-1,5,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+05-HY-B2-1,5,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+05-HY-B2-2,5,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+05-HY-B2-3,5,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+05-HY-2,5,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+06-W-SD-06-01,6,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+06-W-SD-06-01,6,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+06-W-SD-06-02,6,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+06-W-SD-06-02,6,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+06-W-SD-06-03,6,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+06-W-SD-06-03,6,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+06-W-SD-06-04,6,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+06-W-SD-06-04,6,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+06-W-SD-06-05,6,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+06-W-FW-06-01,6,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+06-W-FW-06-01,6,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+06-W-FW-06-02,6,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+06-W-FW-06-02,6,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+06-W-FW-06-03,6,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+06-W-FW-06-03,6,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+06-W-FW-06-04,6,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+06-W-FW-06-04,6,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+06-W-FW-06-05,6,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+06-E-SD-06-01,6,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+06-E-SD-06-01,6,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+06-E-SD-06-02,6,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+06-E-SD-06-02,6,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+06-E-SD-06-03,6,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+06-E-SD-06-03,6,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+06-E-SD-06-04,6,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+06-E-SD-06-04,6,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+06-E-SD-06-05,6,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+06-E-FW-06-01,6,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+06-E-FW-06-01,6,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+06-E-FW-06-02,6,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+06-E-FW-06-02,6,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+06-E-FW-06-03,6,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+06-E-FW-06-03,6,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+06-E-FW-06-04,6,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+06-E-FW-06-04,6,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+06-E-FW-06-05,6,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+06-SD-1,6,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+06-FW-1,6,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+06-SD-2,6,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+06-FW-2,6,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+06-SD-3,6,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+06-FW-3,6,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+06-CW-M,6,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+06-CW-B,6,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+06-CW-V,6,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+06-CW-R,6,Cold water riser,,CW,"Cold water, OD 60",m,3.76,166,624.16
+06-FW-B,6,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+06-FW-V,6,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+06-FW-R,6,Hydrant main riser,,FW,"Fire main, OD 160",m,3.76,380,1428.8
+06-SP-M,6,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+06-SP-B,6,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+06-SP-V,6,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+06-SP-R,6,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.76,248,932.48
+06-SO-R,6,Foul riser,,SO,"Soil riser, OD 110",m,3.76,240,902.4
+06-RW-1,6,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+06-RW-2,6,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+06-RW-3,6,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+06-RW-4,6,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+06-CT-M,6,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+06-CT-B,6,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+06-CT-R,6,Power riser tray,,CT,Power cable tray,m,3.76,238,894.88
+06-DB,6,Floor incoming board,,BD,Distribution board,no.,1,3640,3640
+06-CT-F,6,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+06-CT-L,6,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+06-PA-1,6,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+06-PA-2,6,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+06-AC-S02,6,Wall AC 06-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-S03,6,Wall AC 06-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-S04,6,Wall AC 06-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-S05,6,Wall AC 06-S05,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-S06,6,Wall AC 06-S06,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-S07,6,Wall AC 06-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-N07,6,Wall AC 06-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-S08,6,Wall AC 06-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-N08,6,Wall AC 06-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-S09,6,Wall AC 06-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-N09,6,Wall AC 06-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-AC-N10,6,Wall AC 06-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+06-SP-D1,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H1,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D2,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H2,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D3,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H3,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D4,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H4,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D5,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H5,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D6,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H6,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D7,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H7,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D8,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H8,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D9,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H9,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D10,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H10,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-SP-D11,6,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+06-SP-H11,6,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+06-HY-B1-1,6,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+06-HY-B1-2,6,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+06-HY-B1-3,6,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+06-HY-1,6,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+06-HY-B2-1,6,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+06-HY-B2-2,6,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+06-HY-B2-3,6,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+06-HY-2,6,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+07-W-SD-07-01,7,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+07-W-SD-07-01,7,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+07-W-SD-07-02,7,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+07-W-SD-07-02,7,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+07-W-SD-07-03,7,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+07-W-SD-07-03,7,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+07-W-SD-07-04,7,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+07-W-SD-07-04,7,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+07-W-SD-07-05,7,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+07-W-FW-07-01,7,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+07-W-FW-07-01,7,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+07-W-FW-07-02,7,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+07-W-FW-07-02,7,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+07-W-FW-07-03,7,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+07-W-FW-07-03,7,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+07-W-FW-07-04,7,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+07-W-FW-07-04,7,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+07-W-FW-07-05,7,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+07-E-SD-07-01,7,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+07-E-SD-07-01,7,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+07-E-SD-07-02,7,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+07-E-SD-07-02,7,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+07-E-SD-07-03,7,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+07-E-SD-07-03,7,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+07-E-SD-07-04,7,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+07-E-SD-07-04,7,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+07-E-SD-07-05,7,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+07-E-FW-07-01,7,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+07-E-FW-07-01,7,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+07-E-FW-07-02,7,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+07-E-FW-07-02,7,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+07-E-FW-07-03,7,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+07-E-FW-07-03,7,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+07-E-FW-07-04,7,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+07-E-FW-07-04,7,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+07-E-FW-07-05,7,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+07-SD-1,7,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+07-FW-1,7,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+07-SD-2,7,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+07-FW-2,7,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+07-SD-3,7,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+07-FW-3,7,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+07-CW-M,7,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+07-CW-B,7,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+07-CW-V,7,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+07-CW-R,7,Cold water riser,,CW,"Cold water, OD 60",m,3.76,166,624.16
+07-FW-B,7,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+07-FW-V,7,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+07-FW-R,7,Hydrant main riser,,FW,"Fire main, OD 160",m,3.76,380,1428.8
+07-SP-M,7,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+07-SP-B,7,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+07-SP-V,7,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+07-SP-R,7,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.76,248,932.48
+07-SO-R,7,Foul riser,,SO,"Soil riser, OD 110",m,3.76,240,902.4
+07-RW-1,7,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+07-RW-2,7,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+07-RW-3,7,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+07-RW-4,7,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+07-CT-M,7,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+07-CT-B,7,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+07-CT-R,7,Power riser tray,,CT,Power cable tray,m,3.76,238,894.88
+07-DB,7,Floor incoming board,,BD,Distribution board,no.,1,3640,3640
+07-CT-F,7,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+07-CT-L,7,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+07-PA-1,7,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+07-PA-2,7,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+07-AC-S02,7,Wall AC 07-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-S03,7,Wall AC 07-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-S04,7,Wall AC 07-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-S05,7,Wall AC 07-S05,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-S06,7,Wall AC 07-S06,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-S07,7,Wall AC 07-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-N07,7,Wall AC 07-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-S08,7,Wall AC 07-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-N08,7,Wall AC 07-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-S09,7,Wall AC 07-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-N09,7,Wall AC 07-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-AC-N10,7,Wall AC 07-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+07-SP-D1,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H1,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D2,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H2,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D3,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H3,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D4,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H4,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D5,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H5,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D6,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H6,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D7,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H7,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D8,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H8,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D9,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H9,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D10,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H10,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-SP-D11,7,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+07-SP-H11,7,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+07-HY-B1-1,7,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+07-HY-B1-2,7,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+07-HY-B1-3,7,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+07-HY-1,7,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+07-HY-B2-1,7,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+07-HY-B2-2,7,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+07-HY-B2-3,7,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+07-HY-2,7,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+08-W-SD-08-01,8,West Smoke extract 1,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+08-W-SD-08-01,8,West Smoke extract 1,West,DB,Duct turn allowance,no.,1,480,480
+08-W-SD-08-02,8,West Smoke extract 2,West,DU,Smoke duct skin,m2,0.832,520,432.64
+08-W-SD-08-02,8,West Smoke extract 2,West,DB,Duct turn allowance,no.,1,480,480
+08-W-SD-08-03,8,West Smoke extract 3,West,DU,Smoke duct skin,m2,10.88,520,5657.6
+08-W-SD-08-03,8,West Smoke extract 3,West,DB,Duct turn allowance,no.,1,480,480
+08-W-SD-08-04,8,West Smoke extract 4,West,DU,Smoke duct skin,m2,0.832,520,432.64
+08-W-SD-08-04,8,West Smoke extract 4,West,DB,Duct turn allowance,no.,1,480,480
+08-W-SD-08-05,8,West Smoke extract 5,West,DU,Smoke duct skin,m2,4.16,520,2163.2
+08-W-FW-08-01,8,West Hydrant main 1,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+08-W-FW-08-01,8,West Hydrant main 1,West,FB,Fire main turn allowance,no.,1,150,150
+08-W-FW-08-02,8,West Hydrant main 2,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+08-W-FW-08-02,8,West Hydrant main 2,West,FB,Fire main turn allowance,no.,1,150,150
+08-W-FW-08-03,8,West Hydrant main 3,West,FW,"Fire main, OD 160",m,6.8,380,2584.0
+08-W-FW-08-03,8,West Hydrant main 3,West,FB,Fire main turn allowance,no.,1,150,150
+08-W-FW-08-04,8,West Hydrant main 4,West,FW,"Fire main, OD 160",m,0.36,380,136.8
+08-W-FW-08-04,8,West Hydrant main 4,West,FB,Fire main turn allowance,no.,1,150,150
+08-W-FW-08-05,8,West Hydrant main 5,West,FW,"Fire main, OD 160",m,2.6,380,988.0
+08-E-SD-08-01,8,East Smoke extract 1,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+08-E-SD-08-01,8,East Smoke extract 1,East,DB,Duct turn allowance,no.,1,480,480
+08-E-SD-08-02,8,East Smoke extract 2,East,DU,Smoke duct skin,m2,0.832,520,432.64
+08-E-SD-08-02,8,East Smoke extract 2,East,DB,Duct turn allowance,no.,1,480,480
+08-E-SD-08-03,8,East Smoke extract 3,East,DU,Smoke duct skin,m2,10.88,520,5657.6
+08-E-SD-08-03,8,East Smoke extract 3,East,DB,Duct turn allowance,no.,1,480,480
+08-E-SD-08-04,8,East Smoke extract 4,East,DU,Smoke duct skin,m2,0.832,520,432.64
+08-E-SD-08-04,8,East Smoke extract 4,East,DB,Duct turn allowance,no.,1,480,480
+08-E-SD-08-05,8,East Smoke extract 5,East,DU,Smoke duct skin,m2,4.16,520,2163.2
+08-E-FW-08-01,8,East Hydrant main 1,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+08-E-FW-08-01,8,East Hydrant main 1,East,FB,Fire main turn allowance,no.,1,150,150
+08-E-FW-08-02,8,East Hydrant main 2,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+08-E-FW-08-02,8,East Hydrant main 2,East,FB,Fire main turn allowance,no.,1,150,150
+08-E-FW-08-03,8,East Hydrant main 3,East,FW,"Fire main, OD 160",m,6.8,380,2584.0
+08-E-FW-08-03,8,East Hydrant main 3,East,FB,Fire main turn allowance,no.,1,150,150
+08-E-FW-08-04,8,East Hydrant main 4,East,FW,"Fire main, OD 160",m,0.36,380,136.8
+08-E-FW-08-04,8,East Hydrant main 4,East,FB,Fire main turn allowance,no.,1,150,150
+08-E-FW-08-05,8,East Hydrant main 5,East,FW,"Fire main, OD 160",m,2.6,380,988.0
+08-SD-1,8,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+08-FW-1,8,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+08-SD-2,8,Smoke duct link,,DU,Smoke duct skin,m2,19.2,520,9984.0
+08-FW-2,8,Hydrant link,,FW,"Fire main, OD 160",m,12.0,380,4560.0
+08-SD-3,8,Smoke duct link,,DU,Smoke duct skin,m2,17.6,520,9152.0
+08-FW-3,8,Hydrant link,,FW,"Fire main, OD 160",m,11.0,380,4180.0
+08-CW-M,8,Cold water main,,CW,"Cold water, OD 60",m,58.0,166,9628.0
+08-CW-B,8,Cold water branch,,CW,"Cold water, OD 60",m,6.02,166,999.32
+08-CW-V,8,Cold water offset,,CW,"Cold water, OD 60",m,0.35,166,58.1
+08-CW-R,8,Cold water riser,,CW,"Cold water, OD 60",m,3.76,166,624.16
+08-FW-B,8,Hydrant main branch,,FW,"Fire main, OD 160",m,4.57,380,1736.6
+08-FW-V,8,Hydrant main offset,,FW,"Fire main, OD 160",m,0.36,380,136.8
+08-FW-R,8,Hydrant main riser,,FW,"Fire main, OD 160",m,3.76,380,1428.8
+08-SP-M,8,Sprinkler main,,SP,"Sprinkler main, OD 90",m,58.0,248,14384.0
+08-SP-B,8,Sprinkler branch,,SP,"Sprinkler main, OD 90",m,3.8,248,942.4
+08-SP-V,8,Sprinkler offset,,SP,"Sprinkler main, OD 90",m,0.28,248,69.44
+08-SP-R,8,Sprinkler riser,,SP,"Sprinkler main, OD 90",m,3.76,248,932.48
+08-SO-R,8,Foul riser,,SO,"Soil riser, OD 110",m,3.76,240,902.4
+08-RW-1,8,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+08-RW-2,8,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+08-RW-3,8,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+08-RW-4,8,External rainwater drop,,RW,"Rainwater, OD 120",m,3.76,202,759.52
+08-CT-M,8,Power tray,,CT,Power cable tray,m,58.0,238,13804.0
+08-CT-B,8,Board feeder tray,,CT,Power cable tray,m,3.32,238,790.16
+08-CT-R,8,Power riser tray,,CT,Power cable tray,m,3.76,238,894.88
+08-DB,8,Floor incoming board,,BD,Distribution board,no.,1,3640,3640
+08-CT-F,8,Incoming board drop,,CT,Power cable tray,m,1.32,238,314.16
+08-CT-L,8,Incoming board link,,CT,Power cable tray,m,0.25,238,59.5
+08-PA-1,8,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+08-PA-2,8,Stair air riser,,PR,Stair air riser skin,m2,8.272,510,4218.72
+08-AC-S02,8,Wall AC 08-S02,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-S03,8,Wall AC 08-S03,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-S04,8,Wall AC 08-S04,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-S05,8,Wall AC 08-S05,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-S06,8,Wall AC 08-S06,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-S07,8,Wall AC 08-S07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-N07,8,Wall AC 08-N07,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-S08,8,Wall AC 08-S08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-N08,8,Wall AC 08-N08,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-S09,8,Wall AC 08-S09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-N09,8,Wall AC 08-N09,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-AC-N10,8,Wall AC 08-N10,,AC,Wall-mounted AC unit,no.,1,5300,5300
+08-SP-D1,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H1,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D2,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H2,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D3,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H3,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D4,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H4,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D5,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H5,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D6,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H6,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D7,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H7,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D8,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H8,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D9,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H9,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D10,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H10,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-SP-D11,8,Sprinkler drop,,SP40,"Sprinkler drops, OD 40",m,0.25,132,33.0
+08-SP-H11,8,Illustrative sprinkler head,,HS,Sprinkler head,no.,1,160,160
+08-HY-B1-1,8,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+08-HY-B1-2,8,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+08-HY-B1-3,8,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+08-HY-1,8,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850
+08-HY-B2-1,8,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,0.4,218,87.2
+08-HY-B2-2,8,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.61,218,350.98
+08-HY-B2-3,8,Hydrant branch,,HY80,"Hydrant branch, OD 80",m,1.01,218,220.18
+08-HY-2,8,Hydrant cabinet,,HY,Hydrant cabinet,no.,1,1850,1850

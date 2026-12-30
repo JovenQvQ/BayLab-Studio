@@ -1,0 +1,52 @@
+[
+  {
+    "id": "West-before",
+    "path": "West-before.ifc",
+    "name": "West bay · Straight run"
+  },
+  {
+    "id": "West-least-cost",
+    "path": "West-least-cost.ifc",
+    "name": "West bay · Lowest cost"
+  },
+  {
+    "id": "West-shared",
+    "path": "West-shared.ifc",
+    "name": "West bay · Repeated detail"
+  },
+  {
+    "id": "East-before",
+    "path": "East-before.ifc",
+    "name": "East bay · Straight run"
+  },
+  {
+    "id": "East-least-cost",
+    "path": "East-least-cost.ifc",
+    "name": "East bay · Lowest cost"
+  },
+  {
+    "id": "East-shared",
+    "path": "East-shared.ifc",
+    "name": "East bay · Repeated detail"
+  },
+  {
+    "id": "floor",
+    "path": "Level04-Combined.ifc",
+    "name": "Level 04 · Combined model"
+  },
+  {
+    "id": "site",
+    "path": "Site-Logistics.ifc",
+    "name": "Construction site · Layout"
+  },
+  {
+    "id": "core-before",
+    "path": "Core-before.ifc",
+    "name": "Shaft walls · Before openings"
+  },
+  {
+    "id": "core-after",
+    "path": "Core-after.ifc",
+    "name": "Shaft walls · After openings"
+  }
+]

@@ -1,0 +1,172 @@
+1
+00:00:00,450 --> 00:00:06,200
+How would you fit a smoke duct and a fire pipe
+past the same beam?
+
+2
+00:00:07,400 --> 00:00:11,750
+Let’s walk through this eight-storey teaching building
+and find out.
+
+3
+00:00:12,850 --> 00:00:17,160
+On Level 04, two bays share the same corridor.
+
+4
+00:00:17,400 --> 00:00:18,900
+Look up.
+
+5
+00:00:19,050 --> 00:00:22,180
+The blue duct runs beside the orange pipe.
+
+6
+00:00:22,270 --> 00:00:24,640
+Both turn away from the beam here.
+
+7
+00:00:25,310 --> 00:00:28,180
+In the original layout, both services run straight.
+
+8
+00:00:28,540 --> 00:00:33,530
+The top of the duct sits 250 mm
+above the underside of the beam.
+
+9
+00:00:33,650 --> 00:00:36,440
+The pipe cuts into the concrete too.
+
+10
+00:00:36,960 --> 00:00:39,680
+How far would you lower them?
+
+11
+00:00:40,220 --> 00:00:46,230
+A common drop of 390 mm clears the west beam.
+
+12
+00:00:47,080 --> 00:00:49,560
+But look at the bottom of the duct.
+
+13
+00:00:49,650 --> 00:00:54,290
+That leaves just 2.34 metres of headroom.
+
+14
+00:00:54,440 --> 00:00:58,040
+We’re 60 mm short of our target.
+
+15
+00:00:58,740 --> 00:01:04,200
+Now let the two services move independently,
+in 10 mm steps.
+
+16
+00:01:04,350 --> 00:01:09,490
+The cheapest west option lowers the duct
+and shifts the pipe sideways.
+
+17
+00:01:09,590 --> 00:01:12,870
+Allow another 20 mm for supports,
+
+18
+00:01:13,060 --> 00:01:16,300
+and that option fails the height check.
+
+19
+00:01:16,680 --> 00:01:19,710
+The east beam is deeper and wider.
+
+20
+00:01:19,850 --> 00:01:22,360
+The west solution clashes here.
+
+21
+00:01:22,450 --> 00:01:27,090
+For a detail we can repeat, move both services sideways.
+
+22
+00:01:27,220 --> 00:01:31,660
+Shift the duct 520 mm south,
+
+23
+00:01:31,760 --> 00:01:36,210
+and the pipe 360 north.
+
+24
+00:01:36,650 --> 00:01:41,220
+Why pay for the extra 40 mm of pipe offset?
+
+25
+00:01:41,330 --> 00:01:47,970
+It increases the smallest gap from 70 to 110 mm.
+
+26
+00:01:48,080 --> 00:01:52,240
+Count the outward and return legs in both bays.
+
+27
+00:01:54,200 --> 00:02:01,140
+At our sample rate, that costs HK$60.80
+across both bays.
+
+28
+00:02:01,320 --> 00:02:03,440
+Check one quantity yourself.
+
+29
+00:02:03,550 --> 00:02:06,080
+Find the long section of blue duct.
+
+30
+00:02:06,170 --> 00:02:10,370
+Multiply its length by the perimeter to get the sheet area
+
+31
+00:02:10,430 --> 00:02:13,170
+before pricing the bends separately.
+
+32
+00:02:14,240 --> 00:02:18,020
+A beam check alone would miss another problem
+at the service shafts.
+
+33
+00:02:18,120 --> 00:02:21,770
+Four branches cross solid walls on each floor.
+
+34
+00:02:21,880 --> 00:02:23,580
+That’s 32 clashes.
+
+35
+00:02:23,670 --> 00:02:27,450
+Reserve the openings, then check the actual solids again.
+
+36
+00:02:27,490 --> 00:02:30,550
+The surrounding boxes still overlap.
+
+37
+00:02:31,280 --> 00:02:37,580
+Back at the site, the nearer storage area shortens
+the delivery route by almost 30 metres.
+
+38
+00:02:37,730 --> 00:02:40,270
+Now, open the first lesson.
+
+39
+00:02:40,490 --> 00:02:43,230
+Predict the headroom before you change the model.
+
+40
+00:02:43,450 --> 00:02:46,450
+For a real project, check the drawings
+
+41
+00:02:46,460 --> 00:02:50,820
+and confirm the fittings, supports and prices
+with the design team.

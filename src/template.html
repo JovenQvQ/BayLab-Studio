@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>BayLab · BIM coordination studio</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap nav flex">
+ <div class="flex identity"><svg role="img" aria-label="BayLab mark" width="32" height="34" viewBox="0 0 36 36" fill="none"><path fill="#09827b" d="M2 9.5 18 1l16 8.5-16 8.7Z"/><path fill="#0b4144" d="m2 12 14.6 8v15L2 27z"/><path fill="#15b6a3" d="M19.4 20 34 12v6.1l-9.1 5v3l9.1-5v6l-14.6 8Z"/><path fill="#fff" d="m7 9.5 11-5.7L23.3 7l-11 5.4Z"/></svg><b>BayLab</b></div>
+ <nav class="pages" aria-label="Workspace">
+  <button data-page="lab" aria-current="page"><i data-i="box"></i>Coordinate</button>
+  <button data-page="design"><i data-i="scatter"></i>Design search</button>
+  <button data-page="inspect"><i data-i="layers"></i>IFC viewer</button>
+  <button data-page="learn"><i data-i="book"></i>Lessons <small id="score" hidden></small></button>
+ </nav>
+ <nav aria-label="Study actions">
+ <button id="openStudy" class="plain" title="Open IFC, a BayLab study or an exported BCF issue" aria-label="Open IFC or study"><i data-i="folder"></i><span>Open</span></button>
+ <input type="file" accept="application/json,.json,.ifc,.bcfzip" multiple id="file" hidden>
+ <button id="edit" class="btn" title="Dimensions, limits and prices" aria-label="Edit inputs and rates"><i data-i="sliders"></i><span>Inputs &amp; rates</span></button>
+ <div class="menubox">
+ <button id="export" class="btn primary" aria-expanded="false" aria-controls="downloads"><i data-i="download"></i>Export<i data-i="down"></i></button>
+ <div id="downloads" hidden>
+  <button data-out="ifc"><i data-i="box"></i><span>Selected model<small id="ifcLabel">IFC4</small></span></button>
+  <button data-out="section"><i data-i="section"></i><span>Selected section<small>SVG drawing</small></span></button>
+  <button data-out="rates"><i data-i="table"></i><span>Quantities &amp; costs<small>CSV · all routes</small></span></button>
+  <button data-out="issues"><i data-i="checks"></i><span>Clearance checks<small>CSV · all routes</small></span></button>
+  <button data-out="search"><i data-i="scatter"></i><span>Feasible designs<small>CSV · complete search</small></span></button>
+  <button data-out="print"><i data-i="print"></i><span>Comparison report<small>Print or save as PDF</small></span></button>
+  <button data-out="json"><i data-i="save"></i><span>Save study<small>BayLab JSON · reopen later</small></span></button>
+ </div>
+ </div>
+ </nav></div>
+</header>
+<main class="wrap">
+ <div id="trail" class="flex" hidden><button id="backToLesson" class="link"><i data-i="book"></i>Back to lesson</button><span id="trailText"></span><button class="plain" id="hideTrail" aria-label="Leave lesson"><i data-i="close"></i></button></div>
+ <div id="studyTop" class="intro flex">
+  <div><div class="flex title"><h1 id="bayTitle">West bay</h1><button id="switchBay" class="square" aria-label="Choose a practice bay" title="Choose a practice bay"><i data-i="down"></i></button><span class="tag" id="sample">Practice model</span></div>
+  <div class="meta flex"><span><i data-i="layers"></i> Level 04</span><span id="extent"></span><span>Beam &amp; services</span></div></div>
+  <div class="intro-actions flex"><button class="plain" id="restore"><i data-i="reset"></i>Reset sample</button><button id="help" class="square" title="How to use BayLab" aria-label="How to use BayLab"><i data-i="help"></i></button></div>
+ </div>
+ <section id="lab">
+  <aside id="assignment" hidden>
+   <div class="flex"><div><h2>Keep 100 mm clear for HK$19,660 or less</h2>
+   <p>Use Independent to adjust the offsets. The standard checks require 80 mm. This exercise asks for a larger gap.</p></div><button class="btn" id="reviewRoute">Check my route</button></div>
+   <div id="verdict" hidden>
+    <p id="critique" role="status"></p>
+    <label for="rationale">What controls your route, and what would you verify before construction?</label>
+    <textarea id="rationale" rows="3" maxlength="3000" placeholder="Write a short decision note…"></textarea>
+    <div class="flex"><button class="btn" id="memo">Save review</button><small>Save review downloads a text file. Save study also keeps the note for this route.</small></div>
+   </div>
+  </aside>
+ <div class="layout">
+  <section class="card viewer" id="viewer" aria-label="Model view">
+    <div class="viewer-tools flex">
+     <div id="views" aria-label="View mode" class="segments">
+       <button data-v="3d" aria-pressed="true"><i data-i="box"></i>3D</button>
+       <button data-v="section" aria-pressed="false"><i data-i="section"></i>Section</button>
+       <button data-v="plan" aria-pressed="false"><i data-i="plan"></i>Plan</button>
+     </div>
+     <div class="flex tools">
+      <button class="square" id="ghost" aria-pressed="false" title="Make beams transparent" aria-label="Transparent beams"><i data-i="eye"></i></button>
+      <button class="square" id="fit" title="Reset camera" aria-label="Reset camera"><i data-i="focus"></i></button>
+      <button class="square" id="expand" aria-pressed="false" title="Expand or restore view" aria-label="Expand or restore view"><i data-i="expand"></i></button>
+     </div>
+    </div>
+    <div id="stations" class="flex" hidden><small>Cut at</small><div class="segments" aria-label="Section location"><button data-cut="0">Entry</button><button data-cut="1">B-02</button><button data-cut="2">B-01</button><button data-cut="3">B-03</button><button data-cut="4">Exit</button></div></div>
+    <div class="viewport">
+      <div id="space"><div id="tip" hidden></div></div><button type="button" id="vector" hidden title="Enlarge drawing" aria-label="Enlarge drawing"></button>
+      <div id="viewguide"></div>
+    </div>
+    <div class="legend flex">
+     <span><b style="background:#98aabd"></b>Beams</span>
+     <span><b style="background:#159795"></b>Smoke duct</span>
+     <span><b style="background:#f16a37"></b>Fire pipe</span>
+     <span id="clashLegend" hidden><b style="background:#e12e4b"></b>Clash</span>
+     <span class="units">mm</span>
+    </div>
+    <div id="metrics"></div>
+  </section>
+  <aside class="card choices">
+    <div class="flex panelname"><h2>Routing options</h2><button class="link" id="seeFits"><span id="fitCount"></span><i data-i="arrow"></i></button></div>
+    <div id="routes" aria-label="Select a route"></div>
+    <div class="rule"></div>
+    <div id="individual" hidden>
+       <div class="control"><div><label for="dOffset">Duct</label> <select id="dMode" aria-label="Duct direction"><option value="0">Straight</option><option value="-1">Drop</option><option value="1">Shift</option></select></div><output id="dLabel" for="dOffset"></output><input type="range" id="dOffset"></div>
+       <div class="control"><div><label for="pOffset">Pipe</label> <select id="pMode" aria-label="Pipe direction"><option value="0">Straight</option><option value="-1">Drop</option><option value="1">Shift</option></select></div><output id="pLabel" for="pOffset"></output><input type="range" id="pOffset"></div>
+    </div>
+    <div class="control" id="commonControl">
+     <label for="offset" id="offsetLabel"></label><output for="offset" id="offsetVal"></output>
+     <input type="range" id="offset">
+    </div>
+    <div class="control">
+     <label for="target">Headroom target</label><output for="target" id="targetVal"></output>
+     <input type="range" id="target">
+    </div>
+    <button id="optimize" class="btn fitbutton"><i data-i="scan"></i><span>Find minimum shift</span></button>
+    <p id="fitnote" role="status" hidden></p>
+  </aside>
+ </div>
+ <section class="card compare">
+   <div class="flex bar"><h2>Route comparison</h2><div class="segments" id="tabs" aria-label="Comparison mode"><button data-tab="overview" aria-pressed="true">Overview</button><button data-tab="cost" aria-pressed="false">Quantities</button><button data-tab="check" aria-pressed="false">Checks</button></div></div>
+   <div class="scroll" tabindex="0" role="region" aria-label="Study results"><table id="results"></table></div>
+   <div class="insight flex" aria-live="polite"><span><i data-i="light"></i></span><div id="summary"></div></div>
+ </section>
+ <details id="nearby" class="card">
+  <summary>Nearby services on Level&nbsp;04 <span id="extraStatus" class="status"></span></summary>
+  <div class="inside">
+   <p>The route search checks two moving services inside the bay. Test them against three more runs from the building IFC. The previews leave your design unchanged. Select a tag to inspect the original runs in the IFC viewer.</p>
+   <div class="switches flex">
+    <div class="segments flex" role="group" aria-label="Compare nearby services">
+     <button data-preview="current">Selected route</button><button data-preview="trial">800 mm trial</button><button data-preview="shared">Shared detail</button>
+    </div>
+    <button class="link" id="extraCsv"><i data-i="download"></i>Save six checks</button>
+   </div>
+   <p id="extraSpec"></p>
+   <div class="profiles">
+   <figure><button type="button" id="extraDrawing" aria-label="Enlarge service section" title="Enlarge service section"></button>
+   <figcaption>Select the section to enlarge. Cut at B-01, 5,500 mm. The table checks the full route, including the turns. Red marks an overlap anywhere along a run.</figcaption></figure>
+   <div><table aria-label="Closest separation in millimetres over all legs">
+    <thead><tr><th>Fixed IFC service</th><th>Duct (mm)</th><th>Pipe (mm)</th></tr></thead><tbody id="extraRows"></tbody>
+   </table><p id="extraReason" role="status"></p></div>
+   </div>
+   <div id="extraScope" class="flex"><p id="extraTotal"></p><button class="link" id="extraAll"><i data-i="table"></i>Save all layouts</button></div>
+  </div>
+ </details>
+ </section>
+<section id="design" hidden>
+  <div class="layout">
+   <div class="card chart"><div class="bar flex"><div><h2>Cost and headroom</h2><p class="muted" id="chartCaption"></p></div><button id="downloadDesigns" class="btn"><i data-i="table"></i>CSV</button></div>
+     <div id="diagram"></div><div id="chartNote"></div></div>
+   <aside class="card filters">
+     <div class="panelname flex"><h2>Search limits</h2><button class="link" id="allLimits">All inputs <i data-i="arrow"></i></button></div>
+     <div id="limits"></div>
+     <div class="rule"></div><div id="counts"></div>
+   </aside>
+  </div>
+  <div class="bar flex searchIntro"><h2>Choose a priority</h2><button id="showMethod" class="link">How the search works <i data-i="help"></i></button></div>
+  <div id="priorities"></div>
+  <section class="card compare" id="stressPanel"><div class="bar flex"><div><h2>What changes the decision?</h2><p class="muted" id="stressExplain"></p></div></div><div class="scroll" tabindex="0"><table id="stress"></table></div></section>
+  <section class="card compare" id="reuse"><div class="bar"><h2>Can both bays use the same detail?</h2><p class="muted">Worked example using the original west and east practice bays. These figures stay fixed as you experiment.</p></div>
+  <div class="scroll" tabindex="0"><table id="repeatResults"></table></div>
+  <div class="insight flex" id="repeatNote"></div>
+  <div class="flex repeatbuttons"><button class="btn" data-case="west">View west detail</button><button class="btn" data-case="east">View east detail</button></div></section>
+</section>
+<section id="inspect" hidden>
+  <div class="intro flex"><div><div class="title flex"><h1>IFC viewer</h1><span id="ifcLoading" class="tag" hidden></span></div><div class="meta">Open one model or combine up to three IFCs with a shared origin. Files stay on this device.</div></div>
+   <div class="flex picker"><select aria-label="Open a practice IFC" id="sampleIfc"><option value="">Practice models</option></select><button id="trace" class="btn">Trace a cost</button><button id="cases" class="btn">Review issues</button><button id="openIFC" class="btn"><i data-i="folder"></i>Open IFC</button></div>
+  </div>
+  <section id="reviewPane" hidden>
+   <div class="flex issueRow">
+    <label for="topics" id="topicLabel">BCF issues</label><select id="topics"></select>
+    <button id="showTopic" class="link">Restore view</button>
+    <button id="showRevision" class="link">Check revision</button>
+    <button id="closeTopics" class="plain">Close</button>
+   </div>
+   <p id="topicMessage" role="status"></p><p id="topicDescription"></p>
+   <p id="moreIssues">Use Open to read a BayLab .bcfzip. For your own IFC, load the matching model first.</p>
+  </section>
+  <div id="placeholder" class="card blank">Choose a practice file or drop an IFC here.</div>
+  <div id="icard" class="layout" hidden>
+    <div>
+    <div class="card viewer inspectViewer" id="ifcViewer">
+     <div class="viewer-tools flex"><div><h2 id="ifcTitle"></h2><p id="ifcStats"></p></div><div class="tools flex">
+      <button class="square" id="xray" title="Fade slabs and walls" aria-label="Fade slabs and walls" aria-pressed="false"><i data-i="eye"></i></button>
+      <button class="square" id="ifcPlan" title="Plan view" aria-label="Plan view"><i data-i="plan"></i></button>
+      <button class="square" id="ifcFit" title="Fit model" aria-label="Fit model"><i data-i="focus"></i></button>
+      <button class="square" id="ifcExpand" title="Expand viewer" aria-label="Expand viewer"><i data-i="expand"></i></button></div>
+     </div>
+    <div class="viewport"><div id="modelStage"></div><p id="emptyModel" hidden>No elements match these filters.</p><div class="guide">Click an element · Drag to orbit · Scroll to zoom</div></div>
+     <div class="legend flex"><div id="match"></div><button id="recover" class="link" hidden>Open in lab <i data-i="arrow"></i></button></div>
+    </div>
+    <div class="card ifcReport"><div class="panelname flex"><h2 id="overlaps"></h2><button id="pairCsv" class="link">Export CSV <i data-i="download"></i></button></div>
+     <select id="screenScope" aria-label="Interference screening scope"><option value="beam">Beams against pipes and ducts</option><option value="wall">Walls against pipes, ducts and trays</option></select>
+     <p class="muted" id="ifcScreenNote"></p><select id="pairs" aria-label="Isolate a pair"></select>
+     <div id="issueTools" hidden>
+      <div class="flex"><label for="issueNote">Issue for review</label><button id="fitIssue" class="link">Zoom to overlap</button></div>
+      <p id="boxRange"></p>
+      <textarea id="issueNote" rows="2" maxlength="1000" placeholder="Describe the decision needed and the check that would resolve it."></textarea>
+      <div class="flex"><button class="btn" id="saveIssue">Save BCF issue</button><p>Includes both IDs, file names, the current view and your note. Keep the original IFC with it.</p></div>
+     </div></div>
+    </div>
+    <aside class="card browser"><div class="panelname flex"><h2>Model elements</h2><button class="link" id="showAll" hidden>Clear filters</button></div>
+     <div class="flex"><select id="type" aria-label="IFC class"></select><select id="storey" aria-label="Storey"></select></div>
+     <input id="filter" type="search" placeholder="Find a name, tag or GlobalId" aria-label="Find an element">
+     <div id="objectInfo" hidden>
+      <h3 id="itemName"></h3><p id="itemType"></p><p id="itemOrigin"></p><p id="itemSize"></p><p id="itemGuid"></p>
+      <div id="itemQuote" hidden></div>
+      <details id="itemData" hidden><summary>IFC attributes</summary><div id="propertySets"></div></details>
+      <div id="itemActions" class="flex"><button class="link" id="ifcZoom">Zoom to</button><button class="link" id="ifcIsolate">Isolate</button></div>
+      <button class="link" id="adopt" hidden></button>
+     </div>
+     <div id="billInfo" hidden><span id="visibleCost"></span><button id="billCsv" class="link">Save takeoff</button></div>
+     <p id="listed"></p><div id="objectList"></div>
+    </aside>
+  </div>
+  <div class="meta ifcLimit">32 MB total · up to 25,000 objects and two million triangles · uncompressed IFC STEP files. Room volumes and openings are hidden. Counts include rendered elements only.</div>
+</section>
+<section id="learn" hidden>
+ <div class="intro flex"><div><h1>Learn by coordinating a corridor</h1><div class="meta">Eight short exercises · Use the model, make a prediction, check the numbers.</div></div><div class="flex courseActions"><button class="plain" id="restart">Reset progress</button><button class="btn" id="openChallenge">Try the challenge</button></div></div>
+ <div id="course"><aside class="card" id="steps"></aside><article class="card" id="lesson"></article></div>
+</section>
+<footer><span>Training example · “Fits” covers two services in the bay. Sample rates exclude supports, insulation and site work.</span><button class="link" id="method">Calculation notes <i data-i="arrow"></i></button></footer>
+</main>
+<section id="report"></section>
+<dialog id="dialog">
+ <div class="dialog-title flex"><h2 id="dialogTitle"></h2><button class="square" id="close" aria-label="Close"><i data-i="close"></i></button></div>
+ <div id="dialogBody"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script>/*CODE*/</script>
+</body>
+</html>

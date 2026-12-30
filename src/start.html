@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><title>BayLab · Start here</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f8f6">
+<style>
+/*FONTS*/
+*{box-sizing:border-box}
+:root{--ink:#102f3b;--sub:#49636b;--teal:#006d66;--bright:#9de6d3;--paper:#f7f9f7;--rule:#d4e1df}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.54 Inter,system-ui,sans-serif;letter-spacing:-.012em}
+header{background:#fff;border-bottom:1px solid var(--rule)}
+.wrap{max-width:1272px;width:92%;margin:0 auto}
+a,button{color:var(--teal);font:inherit;text-decoration:none;cursor:pointer;font-weight:600}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e59b48;outline-offset:4px}
+button{appearance:none;padding:0;border:none;background:none}
+h1,h2,h3,p,ul,figure{margin:0}
+h1,h2,h3{letter-spacing:-.047em;line-height:1.09;text-wrap:balance}
+h1{font-size:clamp(42px,5.25vw,77px);line-height:1.02;font-weight:650}
+h2{font-size:clamp(29px,3.4vw,43px);font-weight:640}
+h3{font-size:21px;letter-spacing:-.03em;font-weight:620;line-height:1.24}
+p{color:var(--sub)}
+.navigation,.actions,.links,.brand,.bar,.lineup{display:flex;gap:23px;align-items:center;flex-wrap:wrap}
+.navigation{min-height:72px;justify-content:space-between;font-size:14px}
+.brand{gap:8px;color:var(--ink);font-weight:740;font-size:24px;letter-spacing:-.052em}
+.brand svg{height:32px;width:32px}
+.brand small,.overline,.micro,.filetype,.timestamp,.count{font:500 12px/1.4 Mono,monospace;letter-spacing:.04em}
+.brand small{margin-left:10px;border-left:1px solid #b8cbc7;padding-left:17px;color:var(--sub)}
+.navigation nav{display:flex;align-items:center;gap:32px}
+.navigation nav a{color:var(--sub);font-weight:530}
+.button{background:var(--teal);display:inline-flex;align-items:center;gap:22px;border-radius:8px;color:white;padding:14px 20px;font-weight:580;font-size:15px;min-height:48px;justify-content:space-between}
+.button:hover{background:#005149;text-decoration:none}
+.button i{font-style:normal;font-size:1.12em;line-height:1}
+header .button{min-height:39px;padding:9px 15px;font-size:14px}
+.hero{display:grid;grid-template-columns:4.35fr 6fr;align-items:center;gap:clamp(28px,5.8vw,87px);padding:58px 0 43px}
+.hero p{max-width:495px;font-size:clamp(16px,1.35vw,19px);line-height:1.54;margin:24px 0}
+.overline{color:var(--teal);text-transform:uppercase;letter-spacing:.09em;margin-bottom:18px;display:block}
+.actions{font-size:14px;gap:21px}
+.videoBlock,section,.transcript{min-width:0}
+.videoWindow{position:relative;border-radius:14px;background:#091a22;overflow:hidden;box-shadow:0 13px 34px #0b3a4714}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+video::cue{color:#fff;background:#082b32dd;font-size:85%}
+#play{background:#fff;color:var(--teal);position:absolute;left:50%;top:48%;transform:translate(-50%,-50%);border-radius:50%;height:66px;width:66px;box-shadow:0 4px 23px #09373733;padding:3px 0 0 5px}
+#play:hover{background:var(--bright)}
+.bar{justify-content:space-between;margin-top:15px;gap:8px;font-size:13px;min-height:26px}
+#now{font-weight:600}
+#cc{font-size:13px;letter-spacing:.01em}
+#cc[aria-pressed=true]{box-shadow:0 2px var(--teal)}
+.tape{display:grid;grid-template-columns:repeat(5,1fr);column-gap:18px;row-gap:12px}
+.tape button{display:flex;text-align:left;flex-direction:column;padding:10px 0 7px;border-top:2px solid #cfdddb;font-size:14px;letter-spacing:-.018em;color:var(--sub);font-weight:540;gap:5px}
+.timestamp,.count,.filetype{color:var(--teal)}
+.tape button[aria-current=true],.tape button:hover{border-color:var(--teal);color:var(--teal)}
+.tape button[aria-current=true]{font-weight:700}
+.tape button[aria-current=true] .timestamp:after{content:'   ▸'}
+details{border-top:1px solid var(--rule);margin-top:14px}
+summary{cursor:pointer;color:var(--teal);font-size:14px;padding:15px 0;font-weight:560}
+.scriptRow{display:grid;grid-template-columns:1fr 2.4fr 2fr;gap:25px;font-size:14px;padding:18px 0 18px;border-top:1px solid var(--rule)}
+.scriptRow button{align-self:start;text-align:left}
+.scriptRow p{line-height:1.65}
+.scriptRow b{display:block}
+.section{border-top:1px solid var(--rule);margin-top:41px;padding-top:48px;scroll-margin-top:22px}
+.lineup{align-items:flex-end;justify-content:space-between;margin-bottom:33px}
+.lineup>p{font-size:14px;max-width:410px}
+.path{list-style:none;padding:0}
+.path>li{display:grid;grid-template-columns:minmax(200px,1.15fr) 1.32fr 1fr;gap:32px;align-items:start;border-top:1px solid var(--rule);padding:25px 0}
+.path .num{display:flex;align-items:baseline;gap:16px}
+.count{font-size:13px}
+.path p{font-size:15px}
+.min{font:500 12px/1.5 Mono,monospace;color:#516971;display:block;margin-top:8px}
+.links{font-size:14px;gap:9px 19px}
+.links a.completed:after{content:' ✓';font-weight:700}
+#pathScore{color:var(--teal);font-size:14px;margin-top:12px;font-weight:580}
+.links a{border-bottom:1px solid #b2cec8}
+.links a:hover{text-decoration:none;border-color:var(--teal)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:25px;margin:40px 0 70px}
+.feature{overflow:hidden;background:#103943;border-radius:12px;color:#fff;display:flex;flex-direction:column}
+.feature img{width:100%;aspect-ratio:2.3;object-fit:cover}
+.feature div{padding:30px 32px 34px;display:flex;align-items:flex-start;flex-direction:column;flex-grow:1}
+.feature h3{font-size:26px;margin-bottom:10px}
+.feature p{color:#dae9e8;font-size:15px;margin:0 0 21px}
+.feature .overline{color:var(--bright);margin-bottom:11px}
+.feature a{color:var(--bright);font-size:15px;margin-top:auto}
+.fileGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;row-gap:38px}
+.fileGrid h3{margin-bottom:16px}
+.fileGrid p{font-size:14px;line-height:1.6;margin-top:11px}
+.fileGrid a{border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:20px;font-size:14px;align-items:center;padding:12px 0;font-weight:530}
+.filetype{font-size:11px;white-space:nowrap}
+.bottom{margin-top:64px;border-top:1px solid var(--rule);padding:26px 0 43px;font-size:13px;display:flex;justify-content:space-between;gap:20px}
+.bottom p{max-width:930px}
+.bottom a{flex-shrink:0}
+@media(min-width:1500px){.wrap{width:87%}}
+@media(max-width:1050px){.hero{padding:40px 0 34px;gap:3.6vw}.hero p{font-size:16px}.actions{gap:13px}.actions .button{gap:11px;font-size:14px;padding:12px 16px}.tape button{font-size:13px}.path>li{grid-template-columns:1fr 1.12fr 1fr;gap:20px}.lineup>p{max-width:330px}.navigation nav{gap:16px}}
+@media(max-width:850px){.wrap{max-width:660px;width:90%}.hero{grid-template-columns:1fr;gap:32px}.hero p{margin:18px 0;max-width:590px}.hero h1 br{display:none}.hero h1{font-size:clamp(42px,7.8vw,63px)}.tape{grid-template-columns:repeat(2,1fr)}.tape button{flex-direction:row;align-items:baseline;gap:10px}.tape button[aria-current=true] .timestamp:after{content:''}.scriptRow{grid-template-columns:1fr;gap:9px}.scriptRow b{display:inline}.navigation nav{display:none}.path>li{grid-template-columns:1fr;gap:12px}.num{justify-content:flex-start}.min{display:inline-block;margin:0 0 0 11px}.path p,.links{margin-left:33px}.pair{grid-template-columns:1fr}.lineup{gap:12px}.lineup>p{max-width:none}.fileGrid{grid-template-columns:1fr}.section{margin-top:32px;padding-top:36px}.bottom{display:block}.bottom a{display:inline-block;margin-top:15px}}
+@media(max-width:500px){.brand small{display:none}.navigation{min-height:60px}.tape{gap:8px 13px}.tape button{align-items:flex-start;font-size:12px;gap:5px;flex-direction:column}.timestamp{font-size:11px}.actions{gap:17px}.feature div{padding:23px}.button{padding:10px 13px}.hero h1 br{display:block}.bar{font-size:12px}.videoWindow{border-radius:8px}.hero{padding:31px 0 23px}.brand{font-size:21px}.brand svg{width:28px}.fileGrid a{font-size:13px}.min{display:block;margin:5px 0 0}.overline{font-size:11px}#play{width:50px;height:50px}#play svg{width:19px}}
+</style></head>
+<body id="top">
+<header><div class="wrap navigation"><a class="brand" href="#top"><!--LOGO-->BayLab <small>STUDY 02</small></a>
+<nav aria-label="Study sections"><a href="#walk">Film</a><a href="#path">Lessons</a><a href="#practice">Practice</a><a href="#files">Files</a></nav>
+<a class="button" href="BayLab.html" target="_blank" rel="noopener">Open lab <i>↗</i></a></div></header>
+<main class="wrap">
+<section id="walk" aria-label="Walkthrough">
+<div class="hero">
+<div><span class="overline">BIM coordination &nbsp; / &nbsp; Level 04</span>
+<h1>One beam,<br> two services</h1>
+<p>Route a smoke duct and a fire pipe through two different bays. Find a layout you can repeat, price it from the model and explain why it works.</p>
+<div class="actions">
+<a class="button" id="begin" href="BayLab.html#lesson-1" target="_blank" rel="noopener"><span id="beginText">Start lesson 1</span> <i>→</i></a>
+<a href="learning/BayLab-learning-guide.pdf" target="_blank" rel="noopener">Study guide ↗</a>
+</div><div id="pathScore" hidden role="status"></div></div>
+<div class="videoBlock">
+<div class="videoWindow"><video id="film" controls playsinline preload="metadata" poster="learning/plates/corridor.png" src="learning/BayLab-walkthrough.mp4" aria-label="Narrated tour of the two Level 04 bays">Play the walkthrough MP4 in the learning folder.</video>
+<button id="play" aria-label="Play walkthrough"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3a1 1 0 0 1 1.5-.86l15 9a1 1 0 0 1 0 1.72l-15 9A1 1 0 0 1 5 21Z"/></svg></button></div>
+<div class="bar"><span id="now">Film &nbsp; / &nbsp; 2 min 52 sec</span><button id="cc" lang="zh-Hant" aria-pressed="false">顯示繁體字幕</button></div>
+</div>
+</div>
+<nav class="tape" aria-label="Video chapters" id="chapters"></nav>
+<details><summary>Read the transcript &nbsp; / &nbsp; <span lang="zh-Hant">中英對照</span></summary><div id="script"></div></details>
+</section>
+<section class="section" id="path">
+<div class="lineup"><div><span class="overline">Learning path &nbsp; / &nbsp; 75 minutes</span><h2>From clash to decision</h2></div>
+<p>Try each calculation before opening its worked answer. Start any lesson directly. Your progress stays in this browser when storage is available.</p></div>
+<ol class="path">
+<!--PATH-->
+</ol>
+</section>
+<section class="pair" id="practice" aria-label="Independent practice and extension">
+<article class="feature"><img src="learning/plates/detail.png" alt="A duct and a fire pipe taking separate routes around a centre beam">
+<div><span class="overline">New bay &nbsp; / &nbsp; 15 min</span><h3>Meet a tighter brief</h3><p>Keep 100 mm clear for at most HK$19,660. Use Check my route, explain your choice and save the decision note. The guide has an answer key.</p><a href="BayLab.html#challenge" target="_blank" rel="noopener">Try the challenge ↗</a></div></article>
+<article class="feature"><img src="learning/plates/site.png" alt="South windows and projected overhangs on the eight-storey building">
+<div><span class="overline">Optional extension &nbsp; / &nbsp; 10 min</span><h3>Shade half a window</h3><p>Measure the shadow on a south-facing window. Vary the projection, inspect its IFC tag and price the change across 76 overhangs.</p><a href="learning/South-shade.html" target="_blank" rel="noopener">Test the facade ↗</a></div></article>
+</section>
+<section class="section" id="files">
+<div class="lineup"><div><span class="overline">Reference files</span><h2>Check the evidence</h2></div><p>Keep the folders together after unzipping. Double-click START-HERE.html in a desktop browser. The examples work offline.</p></div>
+<div class="fileGrid"><!--FILES--></div>
+</section>
+<footer class="bottom"><p>This teaching model uses assumed geometry and sample rates. The organiser’s structural drawings and current prices were unavailable. Use the guide’s handover checklist before adapting the method to new work. The original task book and separate presentation are outside this project.</p><a href="#top">Back to top ↑</a></footer>
+</main>
+<script>/*START*/</script>
+</body></html>

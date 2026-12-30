@@ -1,0 +1,6 @@
+﻿"Study","Route","Status","Clashes","Min gap mm or overlap","Headroom mm","Target mm","Gap incl reserve mm","Duct offset mm (+side / -down)","Pipe offset mm (+side / -down)","Duct m2","Pipe m","Duct elbows","Pipe elbows","Duct HKD/m2","Pipe HKD/m","Duct HKD/elbow","Pipe HKD/elbow","Duct HKD","Pipe HKD","Duct elbows HKD","Pipe elbows HKD","Scope HKD"
+"Illustrative","Straight","2 clashes",2,"Overlap",2730,2400,70,0,0,19.2,12,0,0,520,380,480,150,9984,4560,0,0,14544
+"Illustrative","Drop","Too low",0,140,2340,2400,70,-390,-390,20.448,12.78,4,4,520,380,480,150,10632.96,4856.4,1920,600,18009.36
+"Illustrative","Lanes","Fits",0,110,2730,2400,70,620,620,21.184,13.24,4,4,520,380,480,150,11015.68,5031.2,1920,600,18566.88
+"Illustrative","Lowest cost","Fits",0,70,2410,2400,70,-320,220,20.224,12.44,4,4,520,380,480,150,10516.48,4727.2,1920,600,17763.68
+"Illustrative","Repeated detail","Fits",0,110,2730,2400,70,520,360,20.864,12.72,4,4,520,380,480,150,10849.28,4833.6,1920,600,18202.88

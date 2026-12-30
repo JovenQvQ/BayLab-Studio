@@ -1,0 +1,9 @@
+﻿Case,BCF topic,Open with,Obstacle tag,Service tag,Obstacle GlobalId,Service GlobalId,Compare with,Sheet,Review status,Next check
+West,5d341c06-ab42-4ea4-815a-2a239a6a6267,West-before.ifc,B-01,SD-04-01,3BayLab02W00000000B_01,3BayLab02W0000SD_04_01,West-shared.ifc,M-401,Open for design review,"Confirm real fittings, supports and clearance."
+West,f35becb2-2b3b-4ff7-a4b2-be9b0b2b8b62,West-before.ifc,B-01,FW-04-01,3BayLab02W00000000B_01,3BayLab02W0000FW_04_01,West-shared.ifc,M-401,Open for design review,"Confirm real fittings, supports and clearance."
+East,043394e6-6892-4ce7-b7a2-45edf1a1b0d5,East-before.ifc,B-01,SD-04-01,3BayLab02E00000000B_01,3BayLab02E0000SD_04_01,East-shared.ifc,M-401,Open for design review,"Confirm real fittings, supports and clearance."
+East,d9290391-664a-4099-b807-697c20a2f555,East-before.ifc,B-01,FW-04-01,3BayLab02E00000000B_01,3BayLab02E0000FW_04_01,East-shared.ifc,M-401,Open for design review,"Confirm real fittings, supports and clearance."
+Core,418fd23d-2b59-491e-925a-86e311fc5b0c,Core-before.ifc,04-WALL-39,04-CW-B,3qRrNy3DPIfAmwWS_jZuO5,0oF_yQ2FnNUOsfO25S$2sO,Core-after.ifc,M-402,Open for design review,Verify sleeve and seal with the design team.
+Core,bfe75474-7d05-4907-a1b3-bae0a33742e4,Core-before.ifc,04-WALL-39,04-FW-B,3qRrNy3DPIfAmwWS_jZuO5,0nbIe50enVXuWbQ5KTHl_p,Core-after.ifc,M-402,Open for design review,Verify sleeve and seal with the design team.
+Core,a76b4f7e-53d4-4b81-b1b0-0150e684cf9b,Core-before.ifc,04-WALL-39,04-SP-B,3qRrNy3DPIfAmwWS_jZuO5,2sgPtJJmzGEhKJSRUToMft,Core-after.ifc,M-402,Open for design review,Verify sleeve and seal with the design team.
+Core,dee5e327-2437-425f-82e6-463dcedd7cd6,Core-before.ifc,04-WALL-43,04-CT-B,2URHhIyIjVsBuu2K7RvD63,1Shw7A5hvOjAqhidX_rCpr,Core-after.ifc,M-402,Open for design review,Verify sleeve and seal with the design team.

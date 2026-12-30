@@ -1,0 +1,23 @@
+{
+  "name": "baylab-studio",
+  "version": "2.1.0",
+  "description": "Offline BIM coordination studio for teaching IFC review, route selection and cost tracing.",
+  "repository": "github:Jiangwen-Dong/BayLab-Studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "fflate": "0.8.4",
+    "web-ifc": "0.0.81",
+    "three": "0.180.0",
+    "lucide": "0.468.0",
+    "@fontsource-variable/inter": "5.2.8",
+    "@fontsource/ibm-plex-mono": "5.2.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

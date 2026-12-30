@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><title>South windows · BayLab</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/*FONTS*/
+*{box-sizing:border-box}
+:root{--ink:#163946;--green:#006d66;--line:#d7e2e1;--muted:#4b646d}
+body{margin:0;color:var(--ink);background:#f2f6f6;font:15px/1.5 Inter,system-ui,sans-serif}
+header{background:white;border-bottom:1px solid var(--line)}
+header div,main{width:min(1140px,93%);margin:auto}
+header div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header div{height:67px}
+a,button{font:inherit;color:var(--green);font-weight:630;text-decoration:none;cursor:pointer}
+a:hover{text-decoration:underline}
+button{border:1px solid #c9dbda;border-radius:8px;padding:8px 13px;background:#fff;font-size:13px}
+button:hover{background:#f3f8f8}
+main{margin:40px auto}
+.intro{max-width:750px}
+p{color:var(--muted);margin:7px 0 14px}
+h1,h2,h3,figure{margin:0;line-height:1.23;letter-spacing:-.034em}
+h1{font-size:clamp(28px,4vw,44px);margin:9px 0 12px}
+h2{font-size:19px} h3{font-size:15px;margin:17px 0 7px}
+small,.kicker{font:500 12px/1.4 Mono,monospace;color:var(--green);letter-spacing:.07em;text-transform:uppercase}
+.grid{display:grid;gap:18px;grid-template-columns:1.1fr 1fr;margin-top:25px}
+section{padding:24px;background:white;border:1px solid var(--line);border-radius:14px}
+#cut{margin:18px auto 12px}
+svg{display:block;width:100%;height:auto}
+figcaption,section p,table{font-size:13px;color:var(--muted);line-height:1.55;letter-spacing:0}
+#status{color:var(--green);font-size:12px;font-weight:600}
+#status.var{color:#974e18}
+label{font-size:14px;font-weight:560}
+output,.value,code{font:500 15px/1.4 Mono,monospace}
+input{width:100%;accent-color:var(--green);margin:11px 0 22px;cursor:pointer}
+.controls h2{margin-bottom:22px}
+.totalSet{padding:17px 0 18px;border-block:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:13px;color:var(--muted)}
+.value{font-size:clamp(17px,2.2vw,25px);color:var(--ink);display:block;letter-spacing:-.04em}
+#fraction{color:var(--green)}
+.totalSet div:last-child{grid-column:1/-1}
+#tally{font-size:12px}
+#check{color:#a24a21;margin-bottom:0}
+#check.success{color:var(--green);font-weight:630}
+table{border-collapse:collapse;margin-top:9px;width:100%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{padding:10px;border-bottom:1px solid var(--line)}
+th{font-weight:570;color:var(--muted);font-size:12px}
+th:first-child,td:first-child{text-align:left}
+.picked{color:var(--green);background:#e3f5f0;font-weight:620}
+.scroll{overflow-x:auto}
+code{display:block;color:var(--green);font-size:14px}
+footer{font-size:13px;color:var(--muted);padding:23px 0 15px;max-width:920px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}section{min-width:0;padding:18px}main{max-width:630px;margin-top:26px}.row{gap:8px} header div{font-size:13px}th,td{padding:7px}figure{max-width:560px}}
+@media print{@page{size:A4;margin:12mm}header,button,input{display:none!important}body{background:white}main{width:100%;margin:0}.grid{grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}section{padding:10px;border-radius:0}main,.row,td,th,section p,figcaption,code,footer,#tally{font-size:10px}td,th{padding:4px}h1{font-size:26px}h2{font-size:14px}h3{font-size:12px}.value,output,label{font-size:13px}.totalSet{gap:6px;padding:9px 0;font-size:10px}.controls h2{margin-bottom:9px}#cut{margin:10px 0}footer{padding:16px 0}.scroll{overflow:visible}}
+</style></head>
+<body>
+<header><div><a href="../START-HERE.html">← BayLab</a><small>Facade study</small><button id="print">Print study</button></div></header>
+<main>
+<div class="kicker">Extension  /  South facade</div>
+<h1>How much glass is in shade?</h1>
+<p class="intro">Keep the sun at 45° and shade at least half the glass. Find the shortest projection in 50 mm steps. Then change the angle and explain why the same overhang gives a different result.</p>
+<div class="grid">
+<section><div class="row"><h2>Window 04-W-S02</h2><span id="status"></span></div>
+<figure><div id="cut"></div><figcaption>Vertical section through the middle of the window. The orange ray grazes the edge that controls the shadow. The sun is directly in front of the facade in plan.</figcaption></figure>
+</section>
+<section class="controls">
+<div class="row"><h2>Test a projection</h2><button style="margin-bottom:17px" id="reset">Reset</button></div>
+<div class="row"><label for="depth">Projection from wall face</label><output for="depth" id="depthOut"></output></div>
+<input id="depth" type="range" min="0" max="1400" value="800" step="50">
+<div class="row"><label for="angle">Sun angle above horizontal</label><output for="angle" id="angleOut"></output></div>
+<input id="angle" type="range" min="10" max="75" value="45" step="5">
+<div class="totalSet" aria-live="polite">
+<div>Shaded height<strong class="value" id="fraction"></strong></div>
+<div>All 76 shades<strong class="value" id="total"></strong></div>
+<div>Change from the 800 mm model<strong class="value" id="delta"></strong><span id="tally"></span></div>
+</div>
+<h3>Half the glass at 45°</h3><p id="check" role="status"></p>
+</section>
+<section>
+<h2>Compare different depths</h2><p>Glass height is the same at all 76 windows. The cost uses the individual width of each overhang.</p>
+<div class="scroll"><table><thead><tr><th>Depth</th><th>Shade</th><th>S02 m²</th><th>All 76 at sample rates</th></tr></thead><tbody id="trials"></tbody></table></div>
+<p><a href="../quantities/Shade-pairs.csv" download>Download the 76 pairs ↓</a></p>
+</section>
+<section>
+<h2>Trace the dimensions</h2><h3>01 &nbsp; Locate the edge of the shadow</h3>
+<p>The glass face is 73 mm behind the wall. The underside of the overhang is 60 mm above the glass. The downward shadow from its outer edge measures</p>
+<code id="eq"></code><p id="control"></p>
+<h3>02 &nbsp; Price one overhang</h3>
+<p>The window is 3,600 mm wide. The model adds 150 mm on each side. Multiply the width by the projection in metres.</p>
+<code id="area"></code>
+<p><a href="../BayLab.html#shade" target="_blank" rel="noopener">Inspect 04-SH-S02 in the model ↗</a></p>
+</section>
+</div>
+<footer>Illustrative sensitivity test. The sliders leave the IFC and workbook unchanged. This section omits side effects, other obstructions, weather, diffuse light, glass performance, alternative support details and fabrication limits. An annual energy claim would need a location, a climate file and a building simulation.</footer></main>
+<script>/*SHADE*/</script></body></html>

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "description": "BayLab | synthetic corridor, mm and HKD",
+  "inputs": {
+    "length": 12000,
+    "width": 3000,
+    "slab": 3600,
+    "cross": 460,
+    "depth": 980,
+    "spine": 800,
+    "ductW": 500,
+    "ductH": 300,
+    "ductZ": 2880,
+    "pipeD": 160,
+    "pipeZ": 2860,
+    "drop": 390,
+    "shift": 620,
+    "target": 2400,
+    "gap": 50,
+    "reserve": 20,
+    "under": 0,
+    "spool": 20,
+    "ductRate": 520,
+    "pipeRate": 380,
+    "ductBend": 480,
+    "pipeBend": 150
+  },
+  "route": 3,
+  "offsets": [
+    520,
+    360
+  ]
+}

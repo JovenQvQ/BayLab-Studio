@@ -1,0 +1,132 @@
+{
+  "FND": [
+    "Isolated footings",
+    "m3",
+    1160
+  ],
+  "COL": [
+    "Concrete columns",
+    "m3",
+    1320
+  ],
+  "BM": [
+    "Concrete beams",
+    "m3",
+    1410
+  ],
+  "SL": [
+    "Slabs less modelled openings",
+    "m3",
+    1130
+  ],
+  "ST": [
+    "Stair flights and landings",
+    "m3",
+    1650
+  ],
+  "EW": [
+    "External wall panels",
+    "m2",
+    690
+  ],
+  "IW": [
+    "Internal walls and shaft panels",
+    "m2",
+    415
+  ],
+  "DR": [
+    "Door openings with leaf",
+    "no.",
+    3950
+  ],
+  "WD": [
+    "Glazing and frames",
+    "m2",
+    1240
+  ],
+  "SH": [
+    "External shade projection",
+    "m2",
+    820
+  ],
+  "DU": [
+    "Smoke duct skin",
+    "m2",
+    520
+  ],
+  "FW": [
+    "Fire main, OD 160",
+    "m",
+    380
+  ],
+  "DB": [
+    "Duct turn allowance",
+    "no.",
+    480
+  ],
+  "FB": [
+    "Fire main turn allowance",
+    "no.",
+    150
+  ],
+  "CW": [
+    "Cold water, OD 60",
+    "m",
+    166
+  ],
+  "HY80": [
+    "Hydrant branch, OD 80",
+    "m",
+    218
+  ],
+  "SP40": [
+    "Sprinkler drops, OD 40",
+    "m",
+    132
+  ],
+  "SO": [
+    "Soil riser, OD 110",
+    "m",
+    240
+  ],
+  "RW": [
+    "Rainwater, OD 120",
+    "m",
+    202
+  ],
+  "SP": [
+    "Sprinkler main, OD 90",
+    "m",
+    248
+  ],
+  "CT": [
+    "Power cable tray",
+    "m",
+    238
+  ],
+  "BD": [
+    "Distribution board",
+    "no.",
+    3640
+  ],
+  "AC": [
+    "Wall-mounted AC unit",
+    "no.",
+    5300
+  ],
+  "PR": [
+    "Stair air riser skin",
+    "m2",
+    510
+  ],
+  "HY": [
+    "Hydrant cabinet",
+    "no.",
+    1850
+  ],
+  "HS": [
+    "Sprinkler head",
+    "no.",
+    160
+  ]
+}

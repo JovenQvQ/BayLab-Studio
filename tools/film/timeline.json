@@ -1,0 +1,396 @@
+[
+  [
+    12.5,
+    [
+      [
+        0.2,
+        6.05,
+        0.45
+      ],
+      [
+        7.85,
+        11.84,
+        7.45
+      ]
+    ],
+    [
+      [
+        0.45,
+        6.2,
+        "How would you fit a smoke duct and a fire pipe\npast the same beam?",
+        "排煙風管和消防水管要如何同時繞過這道樑？"
+      ],
+      [
+        7.4,
+        11.75,
+        "Let’s walk through this eight-storey teaching building\nand find out.",
+        "我們走進這幢八層教學樓，找出答案。"
+      ]
+    ]
+  ],
+  [
+    12.5,
+    [
+      [
+        0.503,
+        5.83,
+        0.603
+      ],
+      [
+        7.32,
+        12.98,
+        6.5
+      ]
+    ],
+    [
+      [
+        0.35,
+        4.66,
+        "On Level 04, two bays share the same corridor.",
+        "四樓同一條走廊有兩個樑跨。"
+      ],
+      [
+        4.9,
+        6.4,
+        "Look up.",
+        "抬頭看看。"
+      ],
+      [
+        6.55,
+        9.68,
+        "The blue duct runs beside the orange pipe.",
+        "藍色風管與橙色水管並排。"
+      ],
+      [
+        9.77,
+        12.14,
+        "Both turn away from the beam here.",
+        "兩條管線在這裏轉向，避開樑身。"
+      ]
+    ]
+  ],
+  [
+    15,
+    [
+      [
+        1.96,
+        5.02,
+        0.15
+      ],
+      [
+        7.35,
+        18.65,
+        3.45
+      ]
+    ],
+    [
+      [
+        0.31,
+        3.18,
+        "In the original layout, both services run straight.",
+        "原方案中，兩條管線均為直線。"
+      ],
+      [
+        3.54,
+        8.53,
+        "The top of the duct sits 250 mm\nabove the underside of the beam.",
+        "風管頂高於樑底 250 毫米。"
+      ],
+      [
+        8.65,
+        11.44,
+        "The pipe cuts into the concrete too.",
+        "消防水管也與混凝土樑重疊。"
+      ],
+      [
+        11.96,
+        14.68,
+        "How far would you lower them?",
+        "你會把管線降低多少？"
+      ]
+    ]
+  ],
+  [
+    18.5,
+    [
+      [
+        0.05,
+        18.1,
+        0.05
+      ]
+    ],
+    [
+      [
+        0.22,
+        6.23,
+        "A common drop of 390 mm clears the west beam.",
+        "兩條管線同時下移 390 毫米，便能避開西側的樑。"
+      ],
+      [
+        7.08,
+        9.56,
+        "But look at the bottom of the duct.",
+        "再看看風管底部。"
+      ],
+      [
+        9.65,
+        14.29,
+        "That leaves just 2.34 metres of headroom.",
+        "這樣只剩下 2.34 米淨高。"
+      ],
+      [
+        14.44,
+        18.04,
+        "We’re 60 mm short of our target.",
+        "比目標淨高少 60 毫米。"
+      ]
+    ]
+  ],
+  [
+    18,
+    [
+      [
+        0.14,
+        7.65,
+        0.2
+      ],
+      [
+        9.13,
+        19.43,
+        7.66,
+        0.012
+      ]
+    ],
+    [
+      [
+        0.24,
+        5.7,
+        "Now let the two services move independently,\nin 10 mm steps.",
+        "現在讓兩條管線各自移動，每次 10 毫米。"
+      ],
+      [
+        5.85,
+        10.99,
+        "The cheapest west option lowers the duct\nand shifts the pipe sideways.",
+        "西側最便宜的方案是風管下移，水管側移。"
+      ],
+      [
+        11.09,
+        14.37,
+        "Allow another 20 mm for supports,",
+        "如果為支架多預留 20 毫米，"
+      ],
+      [
+        14.56,
+        17.8,
+        "and that option fails the height check.",
+        "這個方案便不符合淨高要求。"
+      ]
+    ]
+  ],
+  [
+    20,
+    [
+      [
+        0.14,
+        19.8,
+        0.14
+      ]
+    ],
+    [
+      [
+        0.18,
+        3.21,
+        "The east beam is deeper and wider.",
+        "東側的樑更深、更闊。"
+      ],
+      [
+        3.35,
+        5.86,
+        "The west solution clashes here.",
+        "西側方案在這裏會發生碰撞。"
+      ],
+      [
+        5.95,
+        10.59,
+        "For a detail we can repeat, move both services sideways.",
+        "要兩處共用同一做法，可以讓兩條管線都側移。"
+      ],
+      [
+        10.72,
+        15.16,
+        "Shift the duct 520 mm south,",
+        "把風管向南移 520 毫米，"
+      ],
+      [
+        15.26,
+        19.71,
+        "and the pipe 360 north.",
+        "水管向北移 360 毫米。"
+      ]
+    ]
+  ],
+  [
+    17.5,
+    [
+      [
+        0.09,
+        15.9,
+        0.09
+      ]
+    ],
+    [
+      [
+        0.15,
+        4.72,
+        "Why pay for the extra 40 mm of pipe offset?",
+        "為甚麼值得花錢把水管再移開 40 毫米？"
+      ],
+      [
+        4.83,
+        11.47,
+        "It increases the smallest gap from 70 to 110 mm.",
+        "這會把最小間距由 70 毫米增加至 110 毫米。"
+      ],
+      [
+        11.58,
+        15.74,
+        "Count the outward and return legs in both bays.",
+        "兩跨均要計算移出和折返的管段。"
+      ]
+    ]
+  ],
+  [
+    20,
+    [
+      [
+        0.12,
+        10.325,
+        0.12,
+        0.009
+      ],
+      [
+        10.885,
+        19.8,
+        10.325,
+        0.005
+      ]
+    ],
+    [
+      [
+        0.2,
+        7.14,
+        "At our sample rate, that costs HK$60.80\nacross both bays.",
+        "按示例單價計算，兩跨的額外費用合共為港幣 60.80 元。"
+      ],
+      [
+        7.32,
+        9.44,
+        "Check one quantity yourself.",
+        "試試親手覆核一項工程量。"
+      ],
+      [
+        9.55,
+        12.08,
+        "Find the long section of blue duct.",
+        "找出藍色風管中間的長直管段。"
+      ],
+      [
+        12.17,
+        16.37,
+        "Multiply its length by the perimeter to get the sheet area",
+        "長度乘以截面周長，便可得出風管展開面積，"
+      ],
+      [
+        16.43,
+        19.17,
+        "before pricing the bends separately.",
+        "再為彎頭另行計價。"
+      ]
+    ]
+  ],
+  [
+    17,
+    [
+      [
+        2.13,
+        18.65,
+        0.14
+      ]
+    ],
+    [
+      [
+        0.24,
+        4.02,
+        "A beam check alone would miss another problem\nat the service shafts.",
+        "只檢查樑的碰撞，便會漏掉管井位置的另一個問題。"
+      ],
+      [
+        4.12,
+        7.77,
+        "Four branches cross solid walls on each floor.",
+        "每層均有四條支線穿過實牆。"
+      ],
+      [
+        7.88,
+        9.58,
+        "That’s 32 clashes.",
+        "八層合共有 32 處碰撞。"
+      ],
+      [
+        9.67,
+        13.45,
+        "Reserve the openings, then check the actual solids again.",
+        "預留洞口，然後再查驗實體有沒有重疊。"
+      ],
+      [
+        13.49,
+        16.55,
+        "The surrounding boxes still overlap.",
+        "包圍這些構件的外框仍會重疊。"
+      ]
+    ]
+  ],
+  [
+    21,
+    [
+      [
+        0.1,
+        19.8,
+        0.15
+      ]
+    ],
+    [
+      [
+        0.28,
+        6.58,
+        "Back at the site, the nearer storage area shortens\nthe delivery route by almost 30 metres.",
+        "回到工地，較近的存放區可令運送路線縮短近 30 米。"
+      ],
+      [
+        6.73,
+        9.27,
+        "Now, open the first lesson.",
+        "現在打開第一課。"
+      ],
+      [
+        9.49,
+        12.23,
+        "Predict the headroom before you change the model.",
+        "先估算淨高，再修改模型。"
+      ],
+      [
+        12.45,
+        15.45,
+        "For a real project, check the drawings",
+        "實際工程需要先核對圖紙，"
+      ],
+      [
+        15.46,
+        19.82,
+        "and confirm the fittings, supports and prices\nwith the design team.",
+        "再與設計團隊確認配件、支架和價格。"
+      ]
+    ]
+  ]
+]
