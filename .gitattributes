@@ -12,6 +12,7 @@
 # The minified Three.js bundle contains literal GLSL strings.
 /BayLab.html linguist-generated=true whitespace=-blank-at-eol
 /START-HERE.html linguist-generated=true
+/index.html linguist-generated=true
 /learning/South-shade.html linguist-generated=true
 /drawings/*.svg linguist-generated=true
 /quantities/** linguist-generated=true

@@ -32,7 +32,7 @@ JS
 
 The original west minimum has only 10 mm above the height target. With the added allowance, the status becomes **Too low**. A duct side shift of 520 mm and pipe shift of 220 mm now give 2,710 mm at HK$18,096.48.
 
-## Rebuild the offline pages
+## Rebuild the online and offline pages
 
 Use Node.js with npm. The checked environment used Node 26 and npm 11. Run the commands from the project directory, where `package.json` lives. Installation needs internet access unless the packages are cached.
 
@@ -42,7 +42,11 @@ npm test
 npm run build
 ```
 
-The build embeds the study models, web-ifc worker, fonts, WebAssembly and sample BCF packs in `BayLab.html`. It also creates `START-HERE.html` and `learning/South-shade.html`. The home page points to neighbouring files. The lab itself runs alone. Dependency and font licences are included in the generated HTML. Use the locked versions if changing the bundler.
+The build embeds the study models, web-ifc worker, fonts, WebAssembly and sample BCF packs in `BayLab.html`. It generates the same landing page at `index.html` and `START-HERE.html`, plus the extension at `learning/South-shade.html`. The home page points to neighbouring files. The lab itself runs alone. Dependency and font licences are included in the generated HTML. Use the locked versions if changing the bundler.
+
+## Publish on GitHub Pages
+
+The [live studio](https://jiangwen-dong.github.io/BayLab-Studio/) serves the root of the `main` branch. Keep `.nojekyll` at the root and commit the generated pages alongside the source. Run the build before publishing changes. Open the project URL, start a lesson and play a film chapter to check the release. No server application or credentials are required by the lab.
 
 ## Recreate the models and drawings
 

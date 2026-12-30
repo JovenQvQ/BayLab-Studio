@@ -101,7 +101,6 @@ const logo = read('src/template.html').match(
   /<svg role="img" aria-label="BayLab mark"[^>]*>.*?<\/svg>/s,
 )[0];
 const home = makeStart(read('src/start.html'), logo);
-fs.writeFileSync(
-  'START-HERE.html',
-  studyPage(home).replace('/*START*/', () => script),
-);
+// Keep the public project URL and the offline entry point in sync.
+const landingPage = studyPage(home).replace('/*START*/', () => script);
+for (const entry of ['index.html', 'START-HERE.html']) fs.writeFileSync(entry, landingPage);

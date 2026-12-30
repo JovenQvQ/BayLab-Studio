@@ -13,6 +13,21 @@ const names = [
 ];
 const $ = (id) => document.getElementById(id);
 const film = $('film');
+const hosted = ['http:', 'https:'].includes(location.protocol);
+if (hosted) {
+  $('fileHelp').textContent =
+    'The lab and its sample models run in your browser. Download individual files below to use them in other software.';
+  for (const a of document.querySelectorAll('a[href]')) {
+    const path = a.getAttribute('href');
+    if (path.endsWith('.md')) {
+      a.href = 'https://github.com/Jiangwen-Dong/BayLab-Studio/blob/main/' + path;
+    } else if (/\.(ifc|dwg|dxf|csv|xlsx|bcfzip|srt|json)$/i.test(path)) {
+      a.download = '';
+      const label = a.querySelector('.filetype');
+      if (label) label.textContent = label.textContent.replace('↗', '↓');
+    }
+  }
+}
 let start = 0,
   show = false;
 const clock = (n) => Math.floor(n / 60) + ':' + ('0' + Math.floor(n % 60)).slice(-2);
@@ -62,7 +77,7 @@ timeline.forEach(([d, segments, cues], i) => {
 });
 $('play').onclick = () =>
   film.play().catch(() => {
-    $('now').textContent = 'Open the MP4 in the learning folder.';
+    $('now').textContent = hosted ? 'Try the film link under Files or read the transcript.' : 'Open the MP4 in the learning folder.';
   });
 $('cc').onclick = () => {
   show = cc.mode !== 'showing';

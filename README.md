@@ -1,14 +1,14 @@
 # BayLab Studio
 
-**Can the same smoke duct and fire pipe layout work in two different bays?** In this offline BIM lab, route both services through a campus building, check your design against nearby systems and trace the cost of a single duct from the IFC to the bill.
+**Can the same smoke duct and fire pipe layout work in two different bays?** In this interactive BIM lab, route both services through a campus building, check your design against nearby systems and trace the cost of a single duct from the IFC to the bill.
 
-[Download the complete project](https://github.com/Jiangwen-Dong/BayLab-Studio/archive/refs/heads/main.zip) · [Read the learning guide](learning/BayLab-learning-guide.pdf) · [See the four A1 drawings](learning/BayLab-drawings.pdf) · [Review the checks](learning/Checks.md)
+**[Open BayLab Studio online](https://jiangwen-dong.github.io/BayLab-Studio/)** · [Go straight to the 3D lab](https://jiangwen-dong.github.io/BayLab-Studio/BayLab.html) · [Download the complete project](https://github.com/Jiangwen-Dong/BayLab-Studio/archive/refs/heads/main.zip) · [Read the learning guide](learning/BayLab-learning-guide.pdf) · [See the four A1 drawings](learning/BayLab-drawings.pdf) · [Review the checks](learning/Checks.md)
 
 ![Level 04 of the teaching building with the coordinated services running through the central corridor](learning/plates/level04.png)
 
 ## Start the 75-minute lesson
 
-**Open [START-HERE.html](START-HERE.html) after extracting the entire folder.** Start with the 2 minute 52 second film. Pause at 0:40, predict the headroom and then open lesson 1. The guided study takes about 75 minutes. The south-window example adds about 10 minutes.
+[Start online](https://jiangwen-dong.github.io/BayLab-Studio/) or extract the complete download and open [START-HERE.html](START-HERE.html) offline. Start with the 2 minute 52 second film. Pause at 0:40, predict the headroom and then open lesson 1. The guided study takes about 75 minutes. The south-window example adds about 10 minutes.
 
 For a single-file demonstration, copy [BayLab.html](BayLab.html) alone. The lab contains the exercises, search, IFC examples, cost inspection and eight review issues. A desktop browser with WebGL 2 gives the full 3D experience. The plan, section, calculations and exports remain available without WebGL. No server, account or installation is needed to study the examples.
 
