@@ -14,6 +14,7 @@ import { explore, review, scenarios, nameOf } from './search.mjs';
 import { section, plan, fmt, price, cutInfo, sectionClashes } from './draw.mjs';
 import { makeViewer } from './scene.mjs';
 import { makeInspector } from './inspect.mjs';
+import { revitModel } from './revit.mjs';
 import { saveState, readState, exportModel, studyCsv, checkCsv, searchCsv } from './exchange.mjs';
 import { makeDesign } from './design.mjs';
 import { makeNearby, nearby } from './nearby.mjs';
@@ -463,6 +464,7 @@ $('help').onclick = () => {
   dialog(
     'Explore BayLab',
     '<div class="copy"><p>Start with <b>Straight run</b> and <b>Section</b> to see both services hitting beam B-01. Adjust a shared drop or shift, then try the two independent controls.</p><p><b>Design search</b> compares every permitted pair. <b>IFC viewer</b> opens the sample models and your own IFC files. <b>Lessons</b> gives eight guided exercises.</p><p>Drag to orbit, right-drag to pan, scroll to zoom. In the coordination view, focus the canvas and use the arrow keys, +, − or Home. Use <b>Export → Save study</b> before switching cases. Model changes stay in memory until the page closes.</p><button class="btn primary" id="beginCourse">Start lessons</button>' +
+      '<h3>Transfer a bay to Revit</h3><p><b>Export → Revit 2026</b> writes the selected route as a .revit.json file. Use <b>BayLab - Build model</b> in a new Revit project. The <a href="https://jovenqvq.github.io/BayLab-Studio/#revit" target="_blank" rel="noopener">Revit kit and guide ↗</a> are available online. In the complete offline project, see the downloads folder.</p>' +
       notes +
       '</div>',
   );
@@ -1004,6 +1006,10 @@ function data(kind) {
     if (note) state.review = { offsets: s.spec, note };
     save(JSON.stringify(state, null, 2), 'application/json', name + '.json');
   }
+  if (kind === 'revit') {
+    save(JSON.stringify(revitModel(p, s), null, 2), 'application/json', name + '.revit.json');
+    notify('Open this file with BayLab - Build model in Revit 2026. See Help for the kit.');
+  }
   if (kind === 'ifc') save(exportModel(p, s, undefined, spec), 'application/x-step', name + '.ifc');
   if (kind === 'section')
     save(
@@ -1082,6 +1088,8 @@ $('file').onchange = async (e) => {
       await inspector.loadFiles(files);
       return;
     }
+    if (files.length === 1 && files[0].name.toLowerCase().endsWith('.revit.json'))
+      throw Error('Open this file with BayLab - Build model in Revit 2026. To reopen a study here, use Export → Save study.');
     if (files.length !== 1 || files[0].size > 100000)
       throw Error('Select one BayLab JSON study under 100 KB or up to three IFC files.');
     const saved = JSON.parse(await files[0].text());

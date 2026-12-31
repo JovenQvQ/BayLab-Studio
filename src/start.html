@@ -82,6 +82,18 @@ summary{cursor:pointer;color:var(--teal);font-size:14px;padding:15px 0;font-weig
 .feature p{color:#dae9e8;font-size:15px;margin:0 0 21px}
 .feature .overline{color:var(--bright);margin-bottom:11px}
 .feature a{color:var(--bright);font-size:15px;margin-top:auto}
+.kit{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;column-gap:5%;background:#e4f2ed;border:1px solid #c6e2d9;padding:clamp(24px,3.6vw,48px);border-radius:14px;scroll-margin-top:24px}
+.kit h2{font-size:clamp(30px,3vw,39px);margin:12px 0 15px}
+.kit .actions{margin-top:24px}
+.kit p{max-width:530px}
+.kitSteps{border-left:1px solid #b8d5cc;padding-left:10%;font-size:14px}
+.kitSteps h3{font-size:19px}
+.kitSteps ol{padding-left:20px;margin:13px 0}
+.kitSteps li{padding-left:4px;margin-bottom:7px}
+.kitSteps li::marker{color:var(--teal);font-weight:660}
+.kitSteps p{font-size:13px}
+#bundles{margin:0 0 37px;gap:14px 27px}
+@media(max-width:920px){.kit{grid-template-columns:1fr;gap:24px}.kitSteps{padding:20px 0 0;border-top:1px solid #b8d5cc;border-left:none}.kit p{max-width:none}}
 .fileGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;row-gap:38px}
 .fileGrid h3{margin-bottom:16px}
 .fileGrid p{font-size:14px;line-height:1.6;margin-top:11px}
@@ -94,10 +106,11 @@ summary{cursor:pointer;color:var(--teal);font-size:14px;padding:15px 0;font-weig
 @media(max-width:1050px){.hero{padding:40px 0 34px;gap:3.6vw}.hero p{font-size:16px}.actions{gap:13px}.actions .button{gap:11px;font-size:14px;padding:12px 16px}.tape button{font-size:13px}.path>li{grid-template-columns:1fr 1.12fr 1fr;gap:20px}.lineup>p{max-width:330px}.navigation nav{gap:16px}}
 @media(max-width:850px){.wrap{max-width:660px;width:90%}.hero{grid-template-columns:1fr;gap:32px}.hero p{margin:18px 0;max-width:590px}.hero h1 br{display:none}.hero h1{font-size:clamp(42px,7.8vw,63px)}.tape{grid-template-columns:repeat(2,1fr)}.tape button{flex-direction:row;align-items:baseline;gap:10px}.tape button[aria-current=true] .timestamp:after{content:''}.scriptRow{grid-template-columns:1fr;gap:9px}.scriptRow b{display:inline}.navigation nav{display:none}.path>li{grid-template-columns:1fr;gap:12px}.num{justify-content:flex-start}.min{display:inline-block;margin:0 0 0 11px}.path p,.links{margin-left:33px}.pair{grid-template-columns:1fr}.lineup{gap:12px}.lineup>p{max-width:none}.fileGrid{grid-template-columns:1fr}.section{margin-top:32px;padding-top:36px}.bottom{display:block}.bottom a{display:inline-block;margin-top:15px}}
 @media(max-width:500px){.brand small{display:none}.navigation{min-height:60px}.tape{gap:8px 13px}.tape button{align-items:flex-start;font-size:12px;gap:5px;flex-direction:column}.timestamp{font-size:11px}.actions{gap:17px}.feature div{padding:23px}.button{padding:10px 13px}.hero h1 br{display:block}.bar{font-size:12px}.videoWindow{border-radius:8px}.hero{padding:31px 0 23px}.brand{font-size:21px}.brand svg{width:28px}.fileGrid a{font-size:13px}.min{display:block;margin:5px 0 0}.overline{font-size:11px}#play{width:50px;height:50px}#play svg{width:19px}}
+@media(max-width:430px),(min-width:851px) and (max-width:960px){.hero .actions{display:grid;grid-template-columns:auto auto;justify-content:start;gap:14px 28px}.hero .button{grid-column:1/-1;justify-content:space-between}.kit .button{width:100%;gap:6px}.kit .actions{gap:14px}}
 </style></head>
 <body id="top">
 <header><div class="wrap navigation"><a class="brand" href="#top"><!--LOGO-->BayLab <small>STUDY 02</small></a>
-<nav aria-label="Study sections"><a href="#walk">Film</a><a href="#path">Lessons</a><a href="#practice">Practice</a><a href="#files">Files</a></nav>
+<nav aria-label="Study sections"><a href="#walk">Film</a><a href="#path">Lessons</a><a href="#practice">Practice</a><a href="#revit">Revit 2026</a><a href="#files">Files</a></nav>
 <a class="button" href="BayLab.html" target="_blank" rel="noopener">Open lab <i>↗</i></a></div></header>
 <main class="wrap">
 <section id="walk" aria-label="Walkthrough">
@@ -108,6 +121,7 @@ summary{cursor:pointer;color:var(--teal);font-size:14px;padding:15px 0;font-weig
 <div class="actions">
 <a class="button" id="begin" href="BayLab.html#lesson-1" target="_blank" rel="noopener"><span id="beginText">Start lesson 1</span> <i>→</i></a>
 <a href="learning/BayLab-learning-guide.pdf" target="_blank" rel="noopener">Study guide ↗</a>
+<a href="#revit" class="kitJump">Revit kit ↓</a>
 </div><div id="pathScore" hidden role="status"></div></div>
 <div class="videoBlock">
 <div class="videoWindow"><video id="film" controls playsinline preload="metadata" poster="learning/plates/corridor.png" src="learning/BayLab-walkthrough.mp4" aria-label="Narrated tour of the two Level 04 bays">Play the walkthrough MP4 in the learning folder.</video>
@@ -131,8 +145,23 @@ summary{cursor:pointer;color:var(--teal);font-size:14px;padding:15px 0;font-weig
 <article class="feature"><img loading="lazy" src="learning/plates/site.png" alt="South windows and projected overhangs on the eight-storey building">
 <div><span class="overline">Optional extension &nbsp; / &nbsp; 10 min</span><h3>Shade half a window</h3><p>Measure the shadow on a south-facing window. Vary the projection, inspect its IFC tag and price the change across 76 overhangs.</p><a href="learning/South-shade.html" target="_blank" rel="noopener">Test the facade ↗</a></div></article>
 </section>
+<section id="revit" class="kit" aria-labelledby="kitHeading">
+<div><span class="overline">Windows &nbsp; / &nbsp; Revit 2026</span>
+<h2 id="kitHeading">Edit the model in Revit</h2>
+<p>Start with one bay or build the eight-storey example. The kit includes a Windows add-in, its C# source, 13 model inputs and the IFC and CAD files.</p>
+<div class="actions"><a class="button" id="kitDownload" href="downloads/BayLab-Revit-2026.zip" download>Download Revit kit <i>↓</i></a>
+<a href="revit/Start.html" id="kitGuide">Setup and first edit →</a></div>
+</div>
+<div class="kitSteps"><h3>Try your own route</h3>
+<ol><li>In the lab, select a route and choose <strong>Export → Revit 2026</strong>.</li>
+<li>In a new project, use <strong>BayLab - Build model</strong> and select the downloaded <code>.revit.json</code> file.</li>
+<li>Run <strong>Check model</strong>, review the differences and save your own RVT.</li></ol>
+<p>The add-in compiled against the 2026 API. It still needs testing in Revit. Some components use reference solids.</p>
+</div>
+</section>
 <section class="section" id="files">
 <div class="lineup"><div><span class="overline">Reference files</span><h2>Check the evidence</h2></div><p id="fileHelp">Keep the folders together after unzipping. Double-click START-HERE.html in a desktop browser. The examples work offline.</p></div>
+<div id="bundles" class="links"><a href="downloads/BayLab-IFC-CAD.zip" download>IFC and CAD only · ZIP ↓</a><a href="revit/README.md" target="_blank" rel="noopener">Revit source notes ↗</a></div>
 <div class="fileGrid"><!--FILES--></div>
 </section>
 <footer class="bottom"><p>This teaching model uses assumed geometry and sample rates. The organiser’s structural drawings and current prices were unavailable. Use the guide’s handover checklist before adapting the method to new work. The original task book and separate presentation are outside this project.</p><a href="#top">Back to top ↑</a></footer>

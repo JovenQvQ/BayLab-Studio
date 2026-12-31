@@ -10,6 +10,7 @@ The finished study opens offline. These instructions are for editing the source 
 | [search.mjs](../src/search.mjs) | The finite domain, first failed check, tie-breaking, sensitivity studies and the exact intersection of feasible offset pairs. |
 | [solids.mjs](../src/solids.mjs) | Each adjacent pair of legs meets at a common mitre plane. Pipe solids use a 32-sided approximation. |
 | [exchange.mjs](../src/exchange.mjs) and [ifc.js](../src/ifc.js) | State format, element tags and IDs, CSV tables and IFC4 STEP serialization. |
+| [revit.mjs](../src/revit.mjs) and [Revit 2026 source](../revit/) | Active-route export, building data, editable and reference modes, in-model comparison and independent readback. |
 | [nearby.mjs](../src/nearby.mjs) and [extract_context.py](../tools/extract_context.py) | Three fixed profiles measured from both IFC exports, six extra pair checks, and one result per passing layout. |
 | [progress.mjs](../src/progress.mjs) | Per-lesson completion flags shared between tabs when local storage is available. |
 | [lessons.mjs](../src/lessons.mjs) and [challenge.mjs](../src/challenge.mjs) | Worked answers, input checks, budget test and review note. |
@@ -43,6 +44,23 @@ npm run build
 ```
 
 The build embeds the study models, web-ifc worker, fonts, WebAssembly and sample BCF packs in `BayLab.html`. It generates the same landing page at `index.html` and `START-HERE.html`, plus the extension at `learning/South-shade.html`. The home page points to neighbouring files. The lab itself runs alone. Dependency and font licences are included in the generated HTML. Use the locked versions if changing the bundler.
+
+## Build the Revit 2026 downloads
+
+Use the Python environment below, Node.js, npm and the .NET 8 SDK. Keep the two checked-in ZIP files when working on the website alone. When changing the Revit source or any bundled model, drawing, schedule or issue, first regenerate and check the affected files. Then run the following from the repository root.
+
+```sh
+python tools/package_revit.py
+node tools/check_revit_routes.mjs
+npm run build
+python tools/check_delivery.py --ffmpeg ffmpeg
+```
+
+The packager restores the locked Revit 2026 API references for compilation, checks all 13 inputs with the add-in's reader and compares them to independently read IFC geometry. It includes only the BayLab assembly. Use `--no-restore` after a successful restore if the projects and dependencies are unchanged. The [Revit build notes](../revit/README.md) also explain how to compile from the extracted kit and use local Autodesk references.
+
+The [route test](../tools/check_revit_routes.mjs) sweeps each service’s offsets in both bays, then exercises edited dimensions and tight turns. It runs in a temporary directory and uses the active Python environment. Set `PYTHON` if the interpreter has another name.
+
+The website build updates ZIP version links. The delivery check verifies package manifests, bundled source, the workbook, PDFs and subtitle timings. Supply the path to FFmpeg to decode the entire film and read back the embedded subtitles. Without `--ffmpeg` it skips those two media checks. See [Setup and first edit](../revit/Start.html) for the checks that need Revit on Windows.
 
 ## Publish on GitHub Pages
 
@@ -99,7 +117,10 @@ The browser test uses an installed Chrome and Playwright. The test starts its ow
 ```sh
 npm install --no-save --package-lock=false playwright@1.62.1
 node tools/browser-smoke.cjs
+node tools/check_site.cjs
 ```
+
+The first test exercises the local files. The second checks the published edition against the local downloads. Give it the base URL of an HTTP preview ending in `/` to try the same checks before publishing. It tests playback, caption and chapter controls, desktop and mobile layouts, both ZIPs, the Revit guide, a route export, the building viewer, issue revisions and the shade exercise.
 
 With the reported directory assigned to `RESULTS`, compare every exported takeoff line to the independent bills. To regenerate the example issue packs in a working copy, use the second command, then rebuild the lab.
 

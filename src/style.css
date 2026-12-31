@@ -738,6 +738,7 @@ dialog::backdrop {
   font-size: 12px;
 }
 #toast {
+  pointer-events: none;
   position: fixed;
   bottom: 17px;
   left: 50%;

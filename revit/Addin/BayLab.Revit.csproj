@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <Version>2.2.0</Version>
+    <Deterministic>true</Deterministic>
+    <!-- A Git-free source ZIP must produce the same binary as the checkout. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType>none</DebugType>
+    <RevitDir Condition="'$(RevitDir)' == ''">$(ProgramW6432)\Autodesk\Revit 2026</RevitDir>
+    <UseReferencePackages Condition="'$(UseReferencePackages)' == '' and !Exists('$(RevitDir)\RevitAPI.dll')">true</UseReferencePackages>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(UseReferencePackages)' == 'true'">
+    <!-- Compile-time metadata only. Never copy Revit binaries into the kit. -->
+    <PackageReference Include="Nice3point.Revit.Api.RevitAPI" Version="[2026.0.4]" PrivateAssets="all" ExcludeAssets="runtime" />
+    <PackageReference Include="Nice3point.Revit.Api.RevitAPIUI" Version="[2026.0.4]" PrivateAssets="all" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(UseReferencePackages)' != 'true'">
+    <Reference Include="RevitAPI" HintPath="$(RevitDir)\RevitAPI.dll" Private="false" />
+    <Reference Include="RevitAPIUI" HintPath="$(RevitDir)\RevitAPIUI.dll" Private="false" />
+  </ItemGroup>
+</Project>

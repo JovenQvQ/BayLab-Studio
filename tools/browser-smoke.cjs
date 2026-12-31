@@ -79,7 +79,7 @@ const url = require('node:url').pathToFileURL(app + '/BayLab.html').href;
       return loc;
     };
     const allDownloads = {};
-    for (const k of ['ifc', 'section', 'json', 'search', 'issues', 'rates']) {
+    for (const k of ['ifc', 'revit', 'section', 'json', 'search', 'issues', 'rates']) {
       allDownloads[k] = await dl(k);
       assert.ok(fs.statSync(allDownloads[k]).size > 100);
     }
@@ -95,6 +95,19 @@ const url = require('node:url').pathToFileURL(app + '/BayLab.html').href;
     await tap('[data-tab=cost]');
     const comparison = await dl('json');
     const comparisonModel = await dl('ifc');
+    const selectedRevit = await dl('revit');
+    assert.ok(selectedRevit.endsWith('.revit.json'));
+    assert.match(await p.innerText('#toast'), /Build model in Revit 2026/);
+    await p.setInputFiles('#file', selectedRevit);
+    await p.waitForFunction(() => document.getElementById('toast').textContent.includes('Save study'));
+    assert.equal(await p.innerText('#bayTitle'), 'West bay');
+    const payload = JSON.parse(fs.readFileSync(selectedRevit, 'utf8'));
+    const ifcText = fs.readFileSync(comparisonModel, 'utf8');
+    assert.equal(payload.schema, 'BayLab.Revit/1');
+    assert.equal(payload.items.length, 15);
+    assert.ok(payload.items.every((o) => ifcText.includes(o.guid)));
+    assert.equal(payload.items.find((o) => o.tag === 'SD-04-03').axis[2], 2490);
+    assert.equal(payload.items.filter((o) => o.widthAlongY).length, 2);
     const savedSection = fs.readFileSync(await dl('section'), 'utf8');
     assert.match(savedSection, /B-02 at 3,400 mm.*Local height.*Whole bay Too low/);
     await tap('#restore');
@@ -641,6 +654,19 @@ const url = require('node:url').pathToFileURL(app + '/BayLab.html').href;
         if ([855, 360].includes(n)) await snap('start' + n, false);
       }
       await p.setViewportSize({ width: 1440, height: 990 });
+      await tap('.kitJump');
+      await p.locator('#kitHeading').waitFor();
+      assert.equal(new URL(p.url()).hash, '#revit');
+      for (const selector of ['#kitDownload', '#bundles a[download]']) {
+        const anchor = p.locator(selector);
+        const source = require('node:url').fileURLToPath(await anchor.evaluate((a) => a.href));
+        const waitForFile = p.waitForEvent('download');
+        await anchor.click();
+        const downloaded = await waitForFile;
+        const dest = path.join(qaOut, downloaded.suggestedFilename());
+        await downloaded.saveAs(dest);
+        assert.deepEqual(fs.readFileSync(dest), fs.readFileSync(source));
+      }
       const links = await p.locator('a').evaluateAll((links) => links.map((el) => el.href));
       const missing = links.filter((u) => !fs.existsSync(require('node:url').fileURLToPath(u)));
       console.log(

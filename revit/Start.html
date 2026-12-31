@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BayLab Studio · Your first edit in Revit 2026</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102f3b;--text:#334f5a;--teal:#00685f;--rule:#cddeda;--paper:#f6f9f7}
+body{margin:0;background:var(--paper);font:16px/1.55 system-ui,sans-serif;color:var(--text)}
+a{color:var(--teal);text-underline-offset:3px}
+a:hover{color:#133747}
+a:focus-visible{outline:3px solid #e18f36;outline-offset:3px}
+main,header div,footer{max-width:1000px;width:91%;margin:auto}
+header{color:#fff;background:#103943}
+header div{padding:29px 0 42px}
+header p{max-width:720px;color:#e0f2ef;font-size:18px;margin:0}
+header nav{display:flex;gap:6px 24px;flex-wrap:wrap;align-items:center}
+header nav a{color:#aff5e4;font-weight:600;text-decoration:none;font-size:14px}
+header nav a:hover{color:white;text-decoration:underline}
+header nav b{margin-right:auto;font-size:19px;letter-spacing:-.04em}
+h1,h2,h3{line-height:1.12;letter-spacing:-.04em;text-wrap:balance;color:var(--ink)}
+h1{color:white;margin:38px 0 16px;font-size:clamp(34px,5.3vw,54px)}
+h2{font-size:clamp(25px,3.2vw,34px);margin:0 0 16px}
+h3{font-size:21px}
+section{border-bottom:1px solid var(--rule);padding:34px 0;scroll-margin-top:12px}
+p{max-width:83ch;margin:10px 0}
+p:last-child{margin-bottom:0}
+ul,ol{padding-left:1.45em;margin-bottom:0}
+li{margin-top:10px;padding-left:5px}
+li::marker{color:var(--teal);font-weight:700}
+strong{color:var(--ink)}
+code{font:0.92em ui-monospace,monospace;overflow-wrap:anywhere;color:#153f50;background:#e8f0ed;padding:.1em .22em;border-radius:3px}
+aside{background:#e2f1ec;padding:18px 22px;margin:24px 0 0;border-left:4px solid var(--teal)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0}
+th,td{padding:12px 17px 12px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+th{font-weight:650;color:var(--ink)}
+tr>:first-child{width:32%}
+.label{font:600 13px ui-monospace,monospace;color:var(--teal);display:block;letter-spacing:.06em;margin-bottom:13px}
+footer{padding:25px 0 45px;font-size:14px}
+@media(max-width:620px){header nav b{width:100%}header nav{gap:8px 16px}header p{font-size:16px}td,th{font-size:14px;overflow-wrap:anywhere;padding-right:9px}table{table-layout:fixed}aside{padding:14px}body{font-size:15px}}
+@media print{header,body{background:white}header h1,header p,header nav b{color:#102f3b}header nav a{display:none}header div,section{padding:14px 0}h1{margin:12px 0;font-size:27px}body,td,th{font-size:11pt}h2{font-size:18pt}tr,aside,li{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+</head>
+<body>
+<header><div>
+<nav aria-label="Instructions"><b>BayLab Studio &nbsp; / &nbsp; 2.2</b><a href="#install">Setup</a><a href="#first">First edit</a><a href="#models">Models</a><a href="#checks">Checks</a><a href="#ifc">IFC</a></nav>
+<h1>Your first edit in Revit 2026</h1>
+<p>Build a small corridor, change one beam and check the result. Use the same commands to build the teaching building when you are ready.</p>
+</div></header>
+<main>
+<aside><strong>Before you start</strong>
+<p>Use the Windows desktop edition of Revit 2026. The kit contains an unsigned .NET 8 add-in, its C# source and 13 input files. The code compiled against the 2026 API and the source geometry was checked against the IFCs. Revit itself was unavailable for testing. Use a new project and complete the checks below before relying on a saved model.</p>
+<p>The kit creates elements in Revit. You save the RVT yourself. If you only need a reference, <a href="#ifc">use the IFC files</a> without installing anything.</p>
+</aside>
+<section id="install"><span class="label">01 &nbsp; / &nbsp; SETUP</span>
+<h2>Install for your Windows account</h2>
+<ol>
+<li>If you haven’t already, download the <a href="https://jovenqvq.github.io/BayLab-Studio/downloads/BayLab-Revit-2026.zip" download>Revit kit</a> and extract it to a local folder. Keep <code>Models</code>, <code>Reference</code> and <code>Source</code> for the exercises.</li>
+<li>Close Revit. Review the source and follow your organisation’s add-in policy. Use a local build if required. In File Explorer, open <code>%APPDATA%\Autodesk\Revit\Addins\2026</code>. Create the year folder if needed.</li>
+<li>From the kit’s <code>Addin</code> folder, copy <strong>both</strong> <code>BayLab2026.addin</code> and the <code>BayLab2026</code> folder into that directory. The DLL should be at <code>2026\BayLab2026\BayLab.Revit.dll</code>. Keep private copies of any previous version outside the Addins directory.</li>
+<li>Start Revit and open a new project. Look under <strong>Add-Ins → External Tools</strong> for three BayLab commands. If the relative path fails, set all three <code>Assembly</code> entries in the installed manifest to the full local DLL path. Escape any ampersand as <code>&amp;amp;</code>. If policy blocks loading, stop and contact your administrator.</li>
+</ol>
+<p>To uninstall, close Revit and remove just those two copied items. The saved project and source files remain in place.</p>
+</section>
+<section id="first"><span class="label">02 &nbsp; / &nbsp; FIRST EDIT</span>
+<h2>Deepen a beam by 40 mm</h2>
+<ol>
+<li>In a new project, run <strong>BayLab - Build model</strong>. Choose <code>Models\West-shared.revit.json</code> and <strong>Reference solids</strong>. This small file contains 15 source objects including the two slabs. The view is named <strong>BayLab 3D</strong>. Use Zoom to Fit if needed.</li>
+<li>Run <strong>BayLab - Check model</strong> and pick the same file. Review any flagged rows. Save a baseline copy with <strong>File → Save As → Project</strong>.</li>
+<li>Hide the upper slab temporarily. Select the centre beam with Mark <code>BL-B-01</code>. In <strong>BayLab - Resize box</strong>, change the Z dimension from 820 to 860 mm. Keep the top at 3,600 mm. The underside should move from 2,780 to 2,740 mm.</li>
+<li>Run <strong>Check model</strong> again. The expected new difference is 40 mm on B-01. Save the CSV and use <strong>Save As</strong> to keep the trial separate. Undo the resize if you want to return to the original dimensions.</li>
+</ol>
+<h3>Try a native wall on Level 04</h3>
+<p>In another new project, build <code>Level04-Combined.revit.json</code> using <strong>Editable walls and floors</strong>. You should find 259 wall pieces and three floors, including the two stair landings. With 368 source tags, expect 571 tagged elements after the walls are split.</p>
+<p>Find Mark <code>BL-04-WALL-03.1</code> in the 3D view or a wall schedule. Check its original 1,700 mm length and 200 mm thickness. After saving a baseline, change its unconnected height from 3,140 to 3,100 mm in Properties. Check model should report a 40 mm difference for piece 1 of <code>04-WALL-03</code>. Undo the trial or save a separate project.</p>
+<aside><strong>Try a route from the browser</strong>
+<p>Choose a bay and a route in <a href="https://jovenqvq.github.io/BayLab-Studio/BayLab.html">the lab</a>, then use <strong>Export → Revit 2026</strong>. Open the downloaded <code>.revit.json</code> with Build model in a fresh project. Use <strong>Save study</strong> separately to continue editing the inputs in the browser. Revit edits do not update the study, IFC or cost workbook.</p></aside>
+</section>
+<section id="models"><span class="label">03 &nbsp; / &nbsp; MODEL CHOICES</span>
+<h2>Choose one input per project</h2>
+<p>All coordinates use millimetres. The add-in converts them to internal feet once. It uses the project origin and leaves the survey point and shared coordinates alone. Elevations are already included.</p>
+<table><thead><tr><th>File stem in Models</th><th>What it contains</th></tr></thead>
+<tbody>
+<tr><td><code>Level04-Combined</code></td><td>368 physical objects, 18 grid lines and a floor datum at 11,280 mm. Start here for a whole floor.</td></tr>
+<tr><td><code>Building</code></td><td>3,015 physical objects across eight storeys, foundations and roof. The roof datum is 30,080 mm. The plan targets Level 04 when the template supports floor plans.</td></tr>
+<tr><td><code>Faculty-Civil</code><br><code>Faculty-Services</code></td><td>2,281 architectural and structural objects or 734 service objects. Use separate projects and link origin to origin. Building already contains both.</td></tr>
+<tr><td><code>West-*</code> and <code>East-*</code></td><td>Six local examples. Before has seven objects and two intentional beam conflicts. Least-cost and shared have fifteen each. Each local floor is at zero. Their building origins are (12,000, 11,000, 11,280) and (36,000, 11,000, 11,280) mm.</td></tr>
+<tr><td><code>Core-before</code><br><code>Core-after</code></td><td>19 objects per revision at Level 04. Four original wall crossings and four revised openings. The shafts are already in the building.</td></tr>
+<tr><td><code>Site-Logistics</code></td><td>1,044 objects including a repeated exterior. Keep this view separate when measuring quantities.</td></tr>
+</tbody></table>
+<h3>What can I edit?</h3>
+<ul>
+<li><strong>Editable walls and floors</strong> creates Revit wall pieces around the actual openings and single floor sketches with holes. A source wall may have several Revit Marks. Change dimensions, types and floor boundaries with Revit tools. Service solids keep their mitres.</li>
+<li><strong>Editable walls, floors and MEP runs</strong> additionally requests native ducts, pipes and cable trays. Use a metric multi-discipline or systems template. Work with endpoints and sizes in Properties. The runs are separate, square-ended segments. Add fittings, check the resulting size and re-coordinate before using them as a connected system.</li>
+<li><strong>Reference solids</strong> keeps one DirectShape per physical source. Use it for the baseline geometry, including deliberately clashing examples. Other modes also use these solids for framing, doors, windows, stair flights and equipment. These components have no hosted family constraints. Move them in Revit. Use Resize box only on a single, axis-aligned rectangular solid.</li>
+</ul>
+<p>Levels are reused by elevation. The 255 room and shaft records are available in the room schedule and civil IFC. The builder does not create native rooms, loadable families, reinforcement, insulation or production systems.</p>
+</section>
+<section id="checks"><span class="label">04 &nbsp; / &nbsp; ACCEPTANCE</span>
+<h2>Check the transfer before editing</h2>
+<p><strong>Check model</strong> uses stored source identifiers. It reports missing, extra and duplicated BayLab parts, bounding differences over 1 mm, floor net volume differences, end coordinates, pipe outside diameter differences and requested runs placed as reference geometry. Unrelated Revit elements are outside its scope. Matching bounds cannot prove equal shape or clearance.</p>
+<ul>
+<li>Use the <strong>same input file</strong> for the build and the check. Save the CSV, review each flagged row and compare a section and a plan with the IFC. Save, close and reopen the RVT. Repeat the check to verify persistence.</li>
+<li>For Level 04, check 60,000 × 25,000 mm overall, a 160 mm slab and nine stair or shaft holes. In the editable modes expect more elements than source tags because panels are split.</li>
+<li>If a matching system, type or nominal size is missing, the add-in can fall back to a solid. Template pipe tables can give a different outside diameter. Review the actual OD and any vertical rectangular section rotation. The building requests 528 runs, including 66 on Level 04.</li>
+<li>If a build fails, read the reported tag or stage, check that your template has standard wall, floor and 3D view types, then try Reference solids in a new project. Revit can report warnings for intentional intersections. Investigate them before continuing.</li>
+</ul>
+</section>
+<section id="ifc"><span class="label">05 &nbsp; / &nbsp; WITHOUT AN ADD-IN</span>
+<h2>Link the reference model</h2>
+<p>In Revit 2026 use <strong>Insert → Link IFC</strong> and select <code>Level04-Combined.ifc</code>. For all eight storeys link <code>Faculty-Civil.ifc</code> and <code>Faculty-Services.ifc</code> together instead. Keep the same positioning for both. You can also use <strong>File → Open → IFC</strong> to start a project from an exchange file. Imported content may have limited editing controls.</p>
+<p>For the plan, link <code>A401-Level04.dwg</code> in millimetres, origin to origin, in the Level 04 plan. The CAD plan is two-dimensional. Verify one 60 m dimension before measuring.</p>
+<p><a href="https://help.autodesk.com/cloudhelp/2026/ENU/Revit-Model/files/GUID-C61C2E42-0561-48C9-8459-3EAC10EC8E16.htm">Autodesk IFC instructions</a> · <a href="https://help.autodesk.com/cloudhelp/2026/ENU/Revit-API/files/Revit_API_Developers_Guide/Introduction/Add_In_Integration/Revit_API_Revit_API_Developers_Guide_Introduction_Add_In_Integration_Add_in_Registration_html.html">Add-in registration</a></p>
+</section>
+</main><footer>BayLab Studio · Synthetic teaching example. Check real drawings, standards and system design separately. <a href="https://github.com/JovenQvQ/BayLab-Studio/tree/main/revit">Source on GitHub</a></footer>
+</body></html>

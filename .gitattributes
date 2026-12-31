@@ -4,6 +4,7 @@
 *.dxf -text linguist-generated=true
 *.dwg binary
 *.bcfzip binary
+*.zip binary
 *.pdf binary
 *.mp4 binary
 *.xlsx binary

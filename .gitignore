@@ -38,3 +38,10 @@ narration/
 *.zip
 output/
 outputs/
+
+# Local Revit add-in build products
+/revit/**/bin/
+/revit/**/obj/
+/revit/**/.vs/
+!downloads/BayLab-Revit-2026.zip
+!downloads/BayLab-IFC-CAD.zip

@@ -1,0 +1,10 @@
+{
+  "name": "baylab-revit-examples",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Rebuild the six corridor inputs from the Source folder of the Revit kit.",
+  "scripts": {
+    "bays": "node revit/export-bays.mjs work/Models"
+  }
+}

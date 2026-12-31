@@ -12,6 +12,17 @@
 
 For a single-file demonstration, copy [BayLab.html](BayLab.html) alone. The lab contains the exercises, search, IFC examples, cost inspection and eight review issues. A desktop browser with WebGL 2 gives the full 3D experience. The plan, section, calculations and exports remain available without WebGL. No server, account or installation is needed to study the examples.
 
+## Edit the model in Revit 2026
+
+[Download the Revit 2026 kit](https://jovenqvq.github.io/BayLab-Studio/downloads/BayLab-Revit-2026.zip) · [Setup and first edit](https://jovenqvq.github.io/BayLab-Studio/revit/Start.html) · [Read the source](revit/) · [IFC and CAD without an add-in](https://jovenqvq.github.io/BayLab-Studio/downloads/BayLab-IFC-CAD.zip)
+
+1. Extract the kit, open `START-HERE.html` and follow the per-user setup for Windows. The ZIP includes the C# project, an unsigned add-in and 13 model inputs.
+2. In a fresh project, use **Add-Ins → External Tools → BayLab - Build model**. Try `Models/West-shared.revit.json` as **Reference solids** first. The guide walks you through changing beam B-01 by 40 mm and comparing the result with **Check model**.
+3. For native walls and floor sketches, start a new project with `Level04-Combined.revit.json` or `Building.revit.json` and select an editable mode. The optional MEP mode requests individual ducts, pipes and trays where the template supports them. Review any fallback solids, check the model and save your own RVT using **File → Save As → Project**.
+4. To transfer a different route, use **Export → Revit 2026** in the lab and select that `.revit.json` in Build model. Keep a separate **Save study** file to resume in the browser.
+
+Framing, doors, windows and equipment use DirectShape geometry. Native service runs are separate segments and need fittings. The kit contains no prebuilt RVT or RFA. The add-in compiled against the Revit 2026 API and its input geometry was checked against the IFCs. A run inside Revit on Windows is still required to verify placement, editing and save/reopen behaviour.
+
 ## What to leave with
 
 1. **A section.** Start with the straight route. Use the five cuts to distinguish a local conflict from a whole-bay result. Sketch how lowering the duct changes the walking height.
@@ -35,6 +46,7 @@ The preview leaves the study unchanged. The main Export menu uses the selected d
 
 | Location | What to use |
 | --- | --- |
+| [Revit 2026](revit/README.md) | Build a model, resize a rectangular solid and export a comparison CSV. The [two ZIPs](downloads/) also include the IFC, CAD, schedules, drawings and issue packs. |
 | [Learning guide](learning/BayLab-learning-guide.pdf) | Ten A4 pages. Fill in page 8 in a PDF reader that saves forms. |
 | [Film](learning/BayLab-walkthrough.mp4) | 1080p, original model views, AI-generated English voice and English captions. Traditional Chinese is selectable. Both SRT transcripts are in the same folder. |
 | [Drawing set](learning/BayLab-drawings.pdf) | Four A1 sheets. A-401 floor plan, M-401 service plans and sections, M-402 shaft openings, C-101 logistics. Print at 100%. |

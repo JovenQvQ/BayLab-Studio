@@ -26,6 +26,14 @@ Two other directions work well as extensions. The wet riser study asks how a tea
 
 The cost basis in the task book assumes the five utilities and site levelling are already in place, an open site and no secondary transport allowance. It assigns the materials to the contractor's scope. Avoid pricing the short delivery-path example as an automatic budget reduction.
 
+## Rehearse the handoff in Revit 2026
+
+Start with the [beam exercise](../revit/Start.html#first) in a disposable project. Save the original comparison CSV, then deepen B-01 by 40 mm. Predict its revised underside and check the measured difference in section. Keep both revisions and record which file supplied the original dimensions.
+
+Next build `Level04-Combined.revit.json` with editable walls and floors. Compare the plan with A-401, check one grid spacing and count the stair and shaft openings. For a services exercise, use a separate project with the MEP option and inspect the actual outside diameter and fittings needed at each change of direction. Re-run coordination after editing. Changes in Revit do not flow back into the teaching IFCs or the cost workbook.
+
+Use the issued designs and your own native elements for a team entry. DirectShape references and separate MEP runs still require modelling and discipline review.
+
 ## A ten-session rehearsal
 
 This is a suggested sequence for a learning project. A real programme depends on the issued files and disciplinary review.

@@ -1,0 +1,3 @@
+# Geometry input generation and independent IFC readback, tested with Python 3.12.
+ifcopenshell==0.9.0.post1
+numpy==2.3.5

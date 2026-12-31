@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Command">
+    <Assembly>BayLab2026\BayLab.Revit.dll</Assembly>
+    <AddInId>BD5F0972-66D9-4D6B-A318-695733CB0850</AddInId>
+    <FullClassName>BayLab.BuildModel</FullClassName>
+    <Text>BayLab - Build model</Text>
+    <Description>Create a teaching model from a BayLab .revit.json file in a new project.</Description>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+    <VendorId>BYLB</VendorId>
+    <VendorDescription>BayLab Studio</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>BayLab2026\BayLab.Revit.dll</Assembly>
+    <AddInId>F1126E80-F580-4DD4-88C3-F70DE4E61C54</AddInId>
+    <FullClassName>BayLab.ResizeBox</FullClassName>
+    <Text>BayLab - Resize box</Text>
+    <Description>Change the dimensions of one rectangular BayLab solid in millimetres.</Description>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+    <VendorId>BYLB</VendorId>
+    <VendorDescription>BayLab Studio</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Assembly>BayLab2026\BayLab.Revit.dll</Assembly>
+    <AddInId>20D374F9-AA96-463B-A2B4-BC6DBAECE4E5</AddInId>
+    <FullClassName>BayLab.AuditModel</FullClassName>
+    <Text>BayLab - Check model</Text>
+    <Description>Compare placed elements with the original BayLab file.</Description>
+    <VisibilityMode>NotVisibleWhenNoActiveDocument</VisibilityMode>
+    <VendorId>BYLB</VendorId>
+    <VendorDescription>BayLab Studio</VendorDescription>
+  </AddIn>
+</RevitAddIns>

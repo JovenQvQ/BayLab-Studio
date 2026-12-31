@@ -481,7 +481,7 @@ def choose(c):
         "LESSONS 5–7    /    DECISION",
     )
     s.intro(
-        "Set the zone below the services to 20 mm. The cheapest west route now leaves 2,390 mm. Shifting the duct sideways by 520 mm gives 2,730 mm before that allowance."
+        "Allow 20 mm below both services. The original west minimum now leaves 2,390 mm and fails. Shifting the duct sideways by 520 mm leaves 2,710 mm after the allowance."
     )
     s.plate("plan", L, 158, 245, 134)
     x = L + 266
@@ -873,7 +873,7 @@ def handoff(c):
         (
             "Design models",
             "pp. 3–4",
-            "Separate civil and services IFCs, 255 spaces and representative system runs. No rebar or finishes.",
+            "Civil and services IFCs, 255 spaces and Revit 2026 model inputs. No rebar or finishes.",
             "Replace the assumed frame with the issued foundations, slabs, beams and columns. Complete systems in the chosen native tools.",
         ),
         (
@@ -903,7 +903,7 @@ def handoff(c):
         (
             "Presentation",
             "§5–6, part IV",
-            "An anonymous 1080p teaching film with narration and captions. A separate slide deck explains the decision.",
+            "A 1080p teaching film with narration and captions. The slide deck is separate from the downloads.",
             "Replace all example content with the team’s work. Verify export formats and size, remove identifying content and name the delivery files as required.",
         ),
     ]
@@ -1012,7 +1012,8 @@ def key(c):
 
 def build():
     fonts()
-    doc = canvas.Canvas(str(DEST), pagesize=A4, pageCompression=1, lang="en")
+    DEST.parent.mkdir(parents=True, exist_ok=True)
+    doc = canvas.Canvas(str(DEST), pagesize=A4, pageCompression=1, lang="en", invariant=1)
     doc.setTitle("One beam, two services | BayLab learning guide")
     doc.setAuthor("BayLab teaching example")
     doc.setSubject(

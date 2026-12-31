@@ -15,13 +15,18 @@ const $ = (id) => document.getElementById(id);
 const film = $('film');
 const hosted = ['http:', 'https:'].includes(location.protocol);
 if (hosted) {
+  const whole = document.createElement('a');
+  whole.id = 'fullProject';
+  whole.href = 'https://github.com/JovenQvQ/BayLab-Studio/archive/refs/heads/main.zip';
+  whole.textContent = 'Complete project and source · ZIP ↓';
+  $('bundles').prepend(whole);
   $('fileHelp').textContent =
     'The lab and its sample models run in your browser. Download individual files below to use them in other software.';
   for (const a of document.querySelectorAll('a[href]')) {
-    const path = a.getAttribute('href');
+    const path = a.getAttribute('href').split('?')[0];
     if (path.endsWith('.md')) {
       a.href = 'https://github.com/JovenQvQ/BayLab-Studio/blob/main/' + path;
-    } else if (/\.(ifc|dwg|dxf|csv|xlsx|bcfzip|srt|json)$/i.test(path)) {
+    } else if (/\.(ifc|dwg|dxf|csv|xlsx|bcfzip|srt|json|zip)$/i.test(path) && !/^https?:/i.test(path)) {
       a.download = '';
       const label = a.querySelector('.filetype');
       if (label) label.textContent = label.textContent.replace('↗', '↓');
